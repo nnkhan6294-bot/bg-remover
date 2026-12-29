@@ -1,0 +1,500 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Privacy Policy | BG Remover NNK</title>
+
+<meta name="description" content="Read the Privacy Policy of BG Remover NNK to learn how image processing, cookies, advertising, and visitor information are handled.">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://nnkhan6294-bot.github.io/bg-remover/privacy.html">
+
+<meta name="google-site-verification" content="Yx73SlDtBSh6LZ-YTDoXZyJVRvu-Si4B6Wh3iVrwcX4">
+
+<meta name="google-adsense-account" content="ca-pub-8699758894187286">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8699758894187286" crossorigin="anonymous"></script>
+
+<meta name="theme-color" content="#102A2A">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #F3F6F5;
+  color: #243333;
+  line-height: 1.8;
+}
+
+header {
+  background: #102A2A;
+  padding: 20px;
+}
+
+.nav {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: #FFFFFF;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  border: 1px solid #A9E8D5;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  background: #A9E8D5;
+  color: #102A2A;
+}
+
+.hero {
+  background: #174747;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 60px 20px 70px;
+  border-bottom: 5px solid #24B889;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 46px);
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #E5F4EF;
+  font-size: 16px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: -30px auto 55px;
+  padding: 0 18px;
+  position: relative;
+}
+
+.content {
+  background: #FFFFFF;
+  padding: clamp(23px, 5vw, 48px);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(16,42,42,0.09);
+  border: 1px solid #DDE8E4;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #116B53;
+  font-size: 22px;
+  margin-bottom: 12px;
+  border-left: 5px solid #24B889;
+  padding-left: 12px;
+}
+
+p {
+  color: #435454;
+  font-size: 16px;
+  margin-bottom: 13px;
+}
+
+ul {
+  padding-left: 25px;
+  margin: 12px 0;
+  color: #435454;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+.highlight {
+  background: #EAF7F1;
+  border-left: 5px solid #15966D;
+  padding: 20px;
+  border-radius: 9px;
+  margin: 18px 0;
+}
+
+.highlight p {
+  color: #174D3E;
+  margin: 0;
+}
+
+.contact-box {
+  background: #F0F8F5;
+  border: 1px solid #CDE9DD;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+.contact-box a {
+  color: #116B53;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.home-button {
+  display: inline-block;
+  background: #117A5B;
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.home-button:hover {
+  background: #0B5943;
+}
+
+footer {
+  background: #102A2A;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+footer p {
+  color: #D9E8E2;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+@media(max-width: 600px) {
+  .logo {
+    font-size: 21px;
+  }
+
+  .hero {
+    padding: 45px 18px 60px;
+  }
+
+  .content {
+    padding: 23px 18px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">BG Remover NNK</div>
+    <a href="index.html">Home</a>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Privacy Policy</h1>
+  <p>Your privacy matters to us. Learn how our website handles information.</p>
+</section>
+
+<main class="container">
+<div class="content">
+
+<section class="section">
+<h2>1. Introduction</h2>
+
+<p>
+Welcome to BG Remover NNK. We respect the privacy of our visitors
+and aim to explain clearly how information may be handled when
+you visit and use our website.
+</p>
+
+<p>
+This Privacy Policy applies to
+https://nnkhan6294-bot.github.io/bg-remover/
+and its related pages and tools.
+</p>
+
+<p>
+By using our website, you acknowledge that you have read
+this Privacy Policy.
+</p>
+</section>
+
+<section class="section">
+<h2>2. Information We May Collect</h2>
+
+<p>
+BG Remover NNK does not ask visitors to create an account
+or provide personal details to use its main background
+removal tool.
+</p>
+
+<p>
+However, some information may be processed by the website
+hosting provider, browser, advertising partners, or other
+third-party services. Depending on those services and your
+settings, this may include:
+</p>
+
+<ul>
+<li>Browser type and device information.</li>
+<li>IP address and general technical information.</li>
+<li>Pages visited and basic usage information.</li>
+<li>Cookies or similar technologies used by third-party services.</li>
+<li>Information you voluntarily send to us by email.</li>
+</ul>
+
+<p>
+We do not claim to collect every type of information listed
+above directly. The information handled depends on the
+services used to operate the website.
+</p>
+</section>
+
+<section class="section">
+<h2>3. Image Processing</h2>
+
+<p>
+Our background removal tool is designed to process selected
+images directly in your web browser using browser-based
+image processing technology.
+</p>
+
+<p>
+The tool may download required processing models and
+technology files from external content delivery services
+when you use it.
+</p>
+
+<p>
+We do not operate a personal image storage account or
+provide an image gallery for visitors. Please remember that
+your browser, device, or other third-party services may
+handle information according to their own policies.
+</p>
+
+<div class="highlight">
+<p>
+<strong>Important:</strong> Please avoid uploading images
+containing sensitive personal information if you are not
+comfortable processing them in your browser.
+</p>
+</div>
+</section>
+
+<section class="section">
+<h2>4. Cookies and Similar Technologies</h2>
+
+<p>
+Cookies are small text files that websites or third-party
+services may store on your device.
+</p>
+
+<p>
+BG Remover NNK may use third-party services that use cookies
+or similar technologies for advertising, security, measurement,
+or other purposes.
+</p>
+
+<p>
+You can manage or disable cookies through your browser
+settings. Some website or third-party features may not
+work as expected if cookies are disabled.
+</p>
+</section>
+
+<section class="section">
+<h2>5. Google AdSense and Advertising</h2>
+
+<p>
+BG Remover NNK may display advertisements provided by
+Google AdSense and other advertising partners.
+</p>
+
+<p>
+Google and its partners may use cookies, advertising
+identifiers, or similar technologies to show, measure,
+and improve advertisements, subject to applicable settings
+and policies.
+</p>
+
+<p>
+Depending on your location, consent choices, and advertising
+settings, you may see personalized or non-personalized ads.
+</p>
+
+<p>
+For more information about how Google uses information,
+please visit Google's Privacy Policy:
+</p>
+
+<p>
+<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+https://policies.google.com/privacy
+</a>
+</p>
+
+<p>
+You can also review Google's advertising settings here:
+</p>
+
+<p>
+<a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
+https://adssettings.google.com/
+</a>
+</p>
+</section>
+
+<section class="section">
+<h2>6. Third-Party Services</h2>
+
+<p>
+Our website may depend on third-party services to provide
+certain features and functionality.
+</p>
+
+<p>These may include:</p>
+
+<ul>
+<li>GitHub Pages for website hosting.</li>
+<li>Content delivery services for loading image-processing technology.</li>
+<li>Google AdSense for advertising, if enabled.</li>
+</ul>
+
+<p>
+These third-party providers may process technical information
+under their own privacy policies. We encourage visitors to
+review the relevant policies of those providers.
+</p>
+</section>
+
+<section class="section">
+<h2>7. Data Security</h2>
+
+<p>
+We aim to provide a website that is accessible and reasonably
+secure. However, no website, browser, or internet transmission
+can be guaranteed to be completely secure.
+</p>
+
+<p>
+Visitors should use updated browsers and devices and avoid
+sharing sensitive information unnecessarily.
+</p>
+</section>
+
+<section class="section">
+<h2>8. Children's Privacy</h2>
+
+<p>
+Our website is a general-purpose image editing tool and is
+not specifically designed to collect personal information
+from children.
+</p>
+
+<p>
+We do not knowingly request children to submit personal
+information through the background removal tool.
+</p>
+</section>
+
+<section class="section">
+<h2>9. Your Privacy Choices</h2>
+
+<p>
+Depending on your location and applicable laws, you may
+have certain rights regarding your personal information.
+These may include requesting access, correction, or deletion
+of information held by a service provider.
+</p>
+
+<p>
+You can also manage cookies through your browser and review
+the privacy settings offered by third-party services.
+</p>
+</section>
+
+<section class="section">
+<h2>10. Changes to This Privacy Policy</h2>
+
+<p>
+We may update this Privacy Policy when our website,
+technology, or applicable requirements change.
+</p>
+
+<p>
+Any updated version will be published on this page.
+We encourage visitors to review this page periodically.
+</p>
+
+<p>
+<strong>Last Updated:</strong> December 29, 2026
+</p>
+</section>
+
+<section class="section">
+<h2>11. Contact Us</h2>
+
+<p>
+If you have any questions about this Privacy Policy or
+the privacy practices of BG Remover NNK, you can contact us
+using the email address below.
+</p>
+
+<div class="contact-box">
+<p><strong>Website:</strong> BG Remover NNK</p>
+<p><strong>Email:</strong> [YOUR CONTACT EMAIL]</p>
+<p>
+<strong>Website URL:</strong>
+https://nnkhan6294-bot.github.io/bg-remover/
+</p>
+</div>
+</section>
+
+<section class="section">
+<h2>Thank You</h2>
+
+<p>
+Thank you for visiting BG Remover NNK and taking the time
+to read our Privacy Policy. We appreciate your trust
+and support.
+</p>
+
+<a href="index.html" class="home-button">Back to Home</a>
+</section>
+
+</div>
+</main>
+
+<footer>
+<p><strong>BG Remover NNK</strong></p>
+<p>Simple tools for easier image editing.</p>
+<p>© 2026 BG Remover NNK. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
