@@ -2,920 +2,446 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>BG Remover NNK – Free AI Background Remover Online</title>
-  <meta name="description" content="Remove image backgrounds online with BG Remover NNK. Create transparent PNG images, change backgrounds and generate creative backgrounds.">
-  <meta name="keywords" content="BG Remover NNK, free background remover, AI background remover, remove image background, transparent PNG, background changer, AI background generator">
-  <meta name="author" content="Nasiruddin Khan">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#5746e9">
-
-  <!-- GOOGLE SEARCH CONSOLE VERIFICATION -->
-  <meta name="google-site-verification" content="Yx73SlDtBSh6LZ-YTDoXZyJVRvu-Si4B6Wh3iVrwcX4">
-
-  <!-- GOOGLE ADSENSE ACCOUNT VERIFICATION -->
-  <meta name="google-adsense-account" content="ca-pub-8699758894187286">
-
-  <!-- GOOGLE ADSENSE AUTO ADS CODE -->
-  <script async
-    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8699758894187286"
-    crossorigin="anonymous"></script>
-
-  <!-- WEBSITE ADDRESS -->
-  <link rel="canonical" href="https://nnkhan6294-bot.github.io/bg-remover/">
-
-  <!-- SOCIAL SHARING -->
-  <meta property="og:title" content="BG Remover NNK – Free AI Background Remover">
-  <meta property="og:description" content="Remove image backgrounds, change backgrounds and create images online.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://nnkhan6294-bot.github.io/bg-remover/">
-  <meta property="og:image" content="https://nnkhan6294-bot.github.io/bg-remover/promo-banner.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --primary: #5746e9;
-      --secondary: #a64de8;
-      --dark: #19182f;
-      --muted: #73758a;
-      --light: #f6f7ff;
-      --border: #e7e8f2;
-      --white: #ffffff;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: Inter, Arial, sans-serif;
-      color: var(--dark);
-      background: var(--light);
-      line-height: 1.6;
-    }
-
-    button, input { font: inherit; }
-    button { cursor: pointer; }
-    a { text-decoration: none; color: inherit; }
-
-    .container {
-      width: min(1160px, 94%);
-      margin: auto;
-    }
-
-    /* HEADER */
-    header {
-      background: white;
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
-
-    .navbar {
-      min-height: 68px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .logo {
-      color: var(--primary);
-      font-size: 22px;
-      font-weight: 900;
-    }
-
-    .logo span { color: var(--dark); }
-
-    .nav-button {
-      background: #efedff;
-      color: var(--primary);
-      border-radius: 10px;
-      padding: 9px 13px;
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    /* FIRST SCREEN */
-    .hero {
-      padding: 26px 0 30px;
-      background: linear-gradient(130deg, #efedff, #eaf7ff, #fff);
-    }
-
-    .hero-heading {
-      text-align: center;
-      margin-bottom: 22px;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      background: #e7e3ff;
-      color: var(--primary);
-      border-radius: 30px;
-      padding: 6px 13px;
-      font-size: 11px;
-      font-weight: 800;
-    }
-
-    h1 {
-      font-size: clamp(29px, 4vw, 43px);
-      line-height: 1.18;
-      font-weight: 900;
-      letter-spacing: -1.2px;
-      margin: 12px 0 7px;
-    }
-
-    .gradient-text {
-      background: linear-gradient(90deg, var(--primary), var(--secondary));
-      background-clip: text;
-      -webkit-background-clip: text;
-      color: transparent;
-    }
-
-    .hero-heading p {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .main-layout {
-      display: grid;
-      grid-template-columns: minmax(220px, .78fr) minmax(0, 1.5fr);
-      gap: 19px;
-      align-items: stretch;
-    }
-
-    /* OWNER PHOTO */
-    .owner-card {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 19px;
-      overflow: hidden;
-      box-shadow: 0 10px 30px #25205b10;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .owner-card img {
-      width: 100%;
-      height: 100%;
-      min-height: 330px;
-      max-height: 460px;
-      object-fit: cover;
-      object-position: center 25%;
-    }
-
-    .owner-caption {
-      padding: 12px;
-      text-align: center;
-    }
-
-    .owner-caption strong { font-size: 14px; }
-    .owner-caption p { font-size: 11px; color: var(--muted); }
-
-    /* REMOVER */
-    .tool-card {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 19px;
-      padding: 22px;
-      box-shadow: 0 10px 30px #25205b10;
-      min-width: 0;
-    }
-
-    .tool-card h2 {
-      font-size: 23px;
-      font-weight: 900;
-    }
-
-    .tool-description {
-      font-size: 13px;
-      color: var(--muted);
-      margin: 5px 0 17px;
-    }
-
-    .upload-area {
-      border: 2px dashed #b9b2ff;
-      background: #fafaff;
-      border-radius: 16px;
-      padding: 24px 13px;
-      text-align: center;
-    }
-
-    .upload-icon { font-size: 37px; }
-
-    .upload-area strong {
-      display: block;
-      font-size: 15px;
-      margin-top: 5px;
-    }
-
-    .upload-area p {
-      font-size: 11px;
-      color: var(--muted);
-      margin: 5px 0 13px;
-    }
-
-    input[type="file"] {
-      display: block;
-      max-width: 100%;
-      margin: 8px auto;
-      padding: 8px;
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      background: white;
-      font-size: 12px;
-    }
-
-    .btn {
-      display: inline-block;
-      border: 0;
-      border-radius: 11px;
-      padding: 12px 17px;
-      font-size: 13px;
-      font-weight: 800;
-      transition: .2s;
-    }
-
-    .btn:hover { transform: translateY(-2px); }
-
-    .primary {
-      color: white;
-      background: linear-gradient(110deg, var(--primary), var(--secondary));
-      box-shadow: 0 7px 18px #5746e935;
-    }
-
-    .full-button {
-      width: 100%;
-      margin-top: 13px;
-      font-size: 15px;
-    }
-
-    button:disabled {
-      opacity: .55;
-      cursor: wait;
-      transform: none;
-    }
-
-    .status {
-      color: var(--primary);
-      font-size: 12px;
-      font-weight: 700;
-      margin-top: 12px;
-      min-height: 20px;
-      overflow-wrap: anywhere;
-    }
-
-    .preview {
-      display: block;
-      max-width: 100%;
-      max-height: 350px;
-      margin: 17px auto 0;
-      border-radius: 12px;
-      background-color: #eee;
-      background-image:
-        linear-gradient(45deg,#ddd 25%,transparent 25%),
-        linear-gradient(-45deg,#ddd 25%,transparent 25%),
-        linear-gradient(45deg,transparent 75%,#ddd 75%),
-        linear-gradient(-45deg,transparent 75%,#ddd 75%);
-      background-size: 20px 20px;
-      background-position: 0 0,0 10px,10px -10px,-10px 0;
-    }
-
-    .download {
-      display: block;
-      text-align: center;
-      margin-top: 12px;
-    }
-
-    .hidden { display: none !important; }
-
-    /* SMALL TRUST ITEMS */
-    .trust {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 9px;
-      margin-top: 17px;
-    }
-
-    .trust div {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 11px;
-      padding: 11px 4px;
-      text-align: center;
-      font-size: 11px;
-      font-weight: 800;
-    }
-
-    /* SECTIONS */
-    .section { padding: 42px 0; }
-
-    .section-heading {
-      text-align: center;
-      margin-bottom: 22px;
-    }
-
-    .section-heading h2 {
-      font-size: 27px;
-      font-weight: 900;
-    }
-
-    .section-heading p {
-      color: var(--muted);
-      font-size: 13px;
-      margin-top: 5px;
-    }
-
-    .promo-image {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 19px;
-      box-shadow: 0 12px 35px #2222;
-    }
-
-    /* OTHER TOOLS */
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .small-tool {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 17px;
-      padding: 19px;
-      min-width: 0;
-    }
-
-    .small-tool h3 {
-      font-size: 17px;
-      margin-bottom: 6px;
-    }
-
-    .small-tool p {
-      font-size: 12px;
-      color: var(--muted);
-      margin-bottom: 12px;
-    }
-
-    .small-tool input[type="text"] {
-      width: 100%;
-      padding: 11px;
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      margin: 7px 0;
-    }
-
-    .small-tool input[type="color"] {
-      width: 48px;
-      height: 38px;
-      vertical-align: middle;
-    }
-
-    .small-tool canvas,
-    .small-tool img {
-      display: block;
-      max-width: 100%;
-      max-height: 270px;
-      margin: 12px auto;
-      border-radius: 10px;
-    }
-
-    /* INFORMATION */
-    .info-box {
-      background: linear-gradient(120deg,#eeedff,#e8f7ff);
-      border-radius: 18px;
-      padding: 24px;
-    }
-
-    .info-box p {
-      font-size: 13px;
-      color: #62677b;
-      margin-top: 9px;
-    }
-
-    .faq {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 13px;
-      padding: 16px;
-      margin: 10px 0;
-    }
-
-    .faq p {
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 5px;
-    }
-
-    footer {
-      background: #19182f;
-      color: white;
-      padding: 30px 0;
-      text-align: center;
-    }
-
-    footer p {
-      color: #c6c6d5;
-      font-size: 12px;
-      margin: 7px 0;
-    }
-
-    footer a {
-      color: white;
-      font-size: 12px;
-      margin: 0 7px;
-    }
-
-    @media(max-width:700px) {
-      .container { width: 94%; }
-
-      .main-layout {
-        grid-template-columns: 1fr;
-      }
-
-      /* On mobile, remover appears before owner photo */
-      .remover-card { order: 1; }
-      .owner-card { order: 2; }
-
-      .owner-card img {
-        height: 300px;
-        min-height: 0;
-        max-height: 360px;
-        object-position: center 25%;
-      }
-
-      .hero-heading h1 { font-size: 30px; }
-      .tool-card { padding: 16px; }
-      .tool-card h2 { font-size: 21px; }
-
-      .trust { grid-template-columns: repeat(2, 1fr); }
-      .cards { grid-template-columns: 1fr; }
-      .section { padding: 30px 0; }
-      .section-heading h2 { font-size: 23px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>BG Remover NNK - Free AI Background Remover</title>
+<meta name="description" content="Remove image backgrounds automatically with AI. Change background colors and download transparent PNG images for free.">
+<meta name="keywords" content="BG Remover NNK, AI Background Remover, Transparent PNG, Background Color Changer">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://nnkhan6294-bot.github.io/bg-remover/">
+
+<!-- Google Search Console Verification -->
+<meta name="google-site-verification" content="Yx73SlDtBSh6LZ-YTDoXZyJVRvu-Si4B6Wh3iVrwcX4">
+
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-8699758894187286">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8699758894187286" crossorigin="anonymous"></script>
+
+<meta name="theme-color" content="#5946df">
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ color:#252342;
+ background:linear-gradient(135deg,#e9e6ff,#e3f8ff);
+ min-height:100vh;
+}
+header{
+ background:linear-gradient(110deg,#5141d8,#9453ef);
+ padding:25px 12px;
+ color:white;
+ text-align:center;
+}
+header h1{margin:0;font-size:29px}
+header p{margin:9px 0 0;font-size:14px}
+main{width:min(720px,94%);margin:25px auto}
+.tabs{display:flex;gap:10px;margin-bottom:18px}
+.tab{
+ flex:1;padding:15px 7px;border:0;border-radius:12px;
+ background:white;color:#5946df;font-weight:bold;
+ font-size:14px;cursor:pointer;
+}
+.tab.active{background:#5946df;color:white}
+.panel{
+ background:white;border-radius:18px;padding:20px;
+ box-shadow:0 7px 28px #342b751b;
+}
+.panel h2{text-align:center;color:#5946df;margin:0 0 9px}
+.subtitle{text-align:center;color:#777;font-size:14px;margin-bottom:20px}
+.upload{
+ display:block;padding:25px 12px;text-align:center;
+ border:2px dashed #9487e9;border-radius:14px;
+ background:#f7f6ff;cursor:pointer;
+}
+.upload strong{display:block;color:#5946df;font-size:17px;margin-bottom:8px}
+.upload small{color:#777}
+#fileInput{display:none}
+.preview{
+ margin-top:18px;min-height:190px;padding:12px;
+ display:flex;align-items:center;justify-content:center;
+ border-radius:13px;overflow:hidden;
+}
+.checker{
+ background-color:#fff;
+ background-image:
+ linear-gradient(45deg,#d7d7d7 25%,transparent 25%),
+ linear-gradient(-45deg,#d7d7d7 25%,transparent 25%),
+ linear-gradient(45deg,transparent 75%,#d7d7d7 75%),
+ linear-gradient(-45deg,transparent 75%,#d7d7d7 75%);
+ background-size:20px 20px;
+ background-position:0 0,0 10px,10px -10px,-10px 0;
+}
+.preview img{max-width:100%;max-height:390px;object-fit:contain}
+#emptyText,#colorEmpty{color:#777;text-align:center}
+.colors{
+ display:flex;align-items:center;justify-content:center;
+ gap:12px;flex-wrap:wrap;margin:20px 0;
+}
+#colorPicker{width:65px;height:45px;border:0;cursor:pointer}
+#colorHex{
+ width:105px;padding:11px;border:1px solid #ddd;
+ border-radius:8px;text-align:center;
+}
+.status{
+ text-align:center;color:#5946df;font-size:14px;
+ line-height:1.6;margin-top:15px;min-height:24px;
+ overflow-wrap:anywhere;
+}
+.progress{
+ display:none;width:100%;height:9px;
+ background:#eee;border-radius:20px;overflow:hidden;margin-top:12px;
+}
+#bar{
+ height:100%;width:0%;
+ background:linear-gradient(90deg,#5946df,#12b9d6);
+ transition:width .25s;
+}
+.download{
+ display:none;margin-top:15px;padding:15px;
+ background:#11a66b;color:white;text-align:center;
+ text-decoration:none;border-radius:12px;font-weight:bold;
+}
+.download:active{transform:scale(.98)}
+.note{
+ text-align:center;font-size:12px;line-height:1.7;
+ color:#777;margin:18px 5px;
+}
+footer{text-align:center;padding:20px;color:#777;font-size:13px}
+.hidden{display:none!important}
+</style>
 </head>
 
 <body>
 
 <header>
-  <div class="container navbar">
-    <a class="logo" href="#">BG Remover <span>NNK</span></a>
-    <a class="nav-button" href="#remover">REMOVE BACKGROUND</a>
-  </div>
+ <h1>BG Remover NNK</h1>
+ <p>AI Background Remover & Background Color Changer</p>
 </header>
 
 <main>
 
-  <!-- MAIN TOOL: FIRST THING VISITORS SEE -->
-  <section class="hero" id="remover">
-    <div class="container">
+ <div class="tabs">
+  <button class="tab active" id="removeTab">✂️ Background Remover</button>
+  <button class="tab" id="colorTab">🎨 Background Color</button>
+ </div>
 
-      <div class="hero-heading">
-        <span class="eyebrow">FREE ONLINE IMAGE TOOL</span>
-        <h1>Remove Image <span class="gradient-text">Background</span></h1>
-        <p>Upload your photo and create a transparent PNG image.</p>
-      </div>
+ <!-- BACKGROUND REMOVER -->
+ <section class="panel" id="removePanel">
+  <h2>AI Background Remover</h2>
+  <div class="subtitle">Select a photo. AI will automatically remove its background.</div>
 
-      <div class="main-layout">
+  <label class="upload" for="fileInput">
+   <strong>📷 Select Your Photo</strong>
+   <small>JPG, PNG or WEBP · Maximum 15 MB</small>
+  </label>
 
-        <!-- YOUR ORIGINAL PHOTO -->
-        <div class="owner-card">
-          <img
-            src="owner-photo.jpg"
-            alt="BG Remover NNK owner"
-            onerror="this.style.minHeight='250px'; this.alt='Please upload owner-photo.jpg to your GitHub repository';"
-          >
-          <div class="owner-caption">
-            <strong>BG Remover NNK</strong>
-            <p>Created by Nasiruddin Khan</p>
-          </div>
-        </div>
+  <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp">
 
-        <!-- AI BACKGROUND REMOVER -->
-        <div class="tool-card">
-          <h2>✂️ AI Background Remover</h2>
-          <p class="tool-description">
-            Remove the background from your photo and download a transparent PNG.
-          </p>
+  <div class="preview checker">
+   <p id="emptyText">Your transparent PNG preview will appear here.</p>
+   <img id="preview" class="hidden" alt="Background removed image">
+  </div>
 
-          <div class="upload-area">
-            <div class="upload-icon">📸</div>
-            <strong>Upload Your Image</strong>
-            <p>Choose a JPG, PNG or WEBP image</p>
+  <div class="progress" id="progress">
+   <div id="bar"></div>
+  </div>
 
-            <input
-              type="file"
-              id="removeFile"
-              accept="image/png,image/jpeg,image/webp"
-            >
+  <div class="status" id="status" role="status" aria-live="polite">
+   Select a photo to begin.
+  </div>
 
-            <button class="btn primary full-button" id="removeBtn">
-              ✨ Remove Background
-            </button>
+  <a class="download" id="transparentDownload" download="NNK-Transparent-Background.png">
+   ⬇ DOWNLOAD TRANSPARENT PNG
+  </a>
+ </section>
 
-            <div class="status" id="removeStatus">
-              Select an image to get started.
-            </div>
-          </div>
+ <!-- BACKGROUND COLOR -->
+ <section class="panel hidden" id="colorPanel">
+  <h2>Background Color Changer</h2>
+  <div class="subtitle">Select a photo and automatically remove its background.</div>
 
-          <img id="removePreview" class="preview hidden" alt="Background removed result">
+  <label class="upload" for="fileInput">
+   <strong>📷 Select Your Photo</strong>
+   <small>Choose a photo to change its background color</small>
+  </label>
 
-          <a
-            id="removeDownload"
-            class="btn primary download hidden"
-            download="BG-Remover-NNK.png"
-          >Download Transparent PNG</a>
-        </div>
+  <div class="colors">
+   <label for="colorPicker">Background Color:</label>
+   <input type="color" id="colorPicker" value="#ffffff">
+   <input type="text" id="colorHex" value="#ffffff" maxlength="7" aria-label="Color hex code">
+  </div>
 
-      </div>
+  <div class="preview checker">
+   <p id="colorEmpty">Your edited photo will appear here.</p>
+   <img id="colorPreview" class="hidden" alt="Image with changed background">
+  </div>
 
-      <div class="trust">
-        <div>⚡ Easy to Use</div>
-        <div>📱 Mobile Friendly</div>
-        <div>🖼️ PNG Download</div>
-        <div>🌐 Online Tool</div>
-      </div>
+  <div class="status" id="colorStatus" role="status" aria-live="polite">
+   Select a photo to begin.
+  </div>
 
-    </div>
-  </section>
+  <a class="download" id="colorDownload" download="NNK-Background-Color.png">
+   ⬇ DOWNLOAD PNG
+  </a>
+ </section>
 
-  <!-- SECOND PHOTO BANNER: OWNER AND CHILDREN -->
-  <section class="section">
-    <div class="container">
-      <img
-        class="promo-image"
-        src="promo-banner.png"
-        alt="BG Remover NNK background removal before and after banner"
-      >
-    </div>
-  </section>
-
-  <!-- TWO OTHER TOOLS -->
-  <section class="section" id="other-tools">
-    <div class="container">
-
-      <div class="section-heading">
-        <h2>More Image Tools</h2>
-        <p>Explore the other tools from BG Remover NNK.</p>
-      </div>
-
-      <div class="cards">
-
-        <!-- BACKGROUND CHANGER -->
-        <div class="small-tool" id="changer">
-          <div class="upload-icon">🎨</div>
-          <h3>Background Changer</h3>
-          <p>Upload a transparent PNG and place a new color behind it.</p>
-
-          <input type="file" id="changeFile" accept="image/*">
-
-          <p>Choose your new background color:</p>
-          <input type="color" id="bgColor" value="#65b8ff">
-
-          <button class="btn primary" id="changeBtn">
-            Apply Background
-          </button>
-
-          <div class="status" id="changeStatus"></div>
-
-          <canvas id="changeCanvas" class="hidden"></canvas>
-
-          <a
-            id="changeDownload"
-            class="btn primary download hidden"
-            download="NNK-Background.png"
-          >Download Image</a>
-        </div>
-
-        <!-- AI BACKGROUND GENERATOR -->
-        <div class="small-tool" id="generator">
-          <div class="upload-icon">✨</div>
-          <h3>AI Background Generator</h3>
-          <p>Describe a background idea and request an image.</p>
-
-          <input
-            type="text"
-            id="prompt"
-            placeholder="Example: beautiful blue studio background"
-          >
-
-          <button class="btn primary" id="generateBtn">
-            Generate Background
-          </button>
-
-          <div class="status" id="generateStatus"></div>
-
-          <img id="generatedImage" class="hidden" alt="Generated background">
-
-          <a
-            id="generatedDownload"
-            class="btn primary download hidden"
-            target="_blank"
-            rel="noopener"
-          >Open Generated Image</a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="info-box">
-        <h2>About BG Remover NNK</h2>
-        <p>
-          BG Remover NNK is an online image editing website created by
-          Nasiruddin Khan. Our goal is to make image background removal
-          and simple background editing accessible to everyone.
-          Upload an image, use the available tools and download your result.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section" id="faq">
-    <div class="container">
-      <div class="section-heading">
-        <h2>Frequently Asked Questions</h2>
-      </div>
-
-      <div class="faq">
-        <strong>How do I remove an image background?</strong>
-        <p>Select your image, press Remove Background and wait for AI processing to finish.</p>
-      </div>
-
-      <div class="faq">
-        <strong>Can I download a transparent image?</strong>
-        <p>The background remover creates a PNG result that can preserve transparency.</p>
-      </div>
-
-      <div class="faq">
-        <strong>Does the website work on mobile?</strong>
-        <p>The layout supports mobile and desktop browsers. AI processing depends on your device and internet connection.</p>
-      </div>
-
-      <div class="faq">
-        <strong>Is the background generator always available?</strong>
-        <p>The generator depends on an external image service, so availability and usage limits may change.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- BASIC PRIVACY INFORMATION -->
-  <section class="section" id="privacy">
-    <div class="container">
-      <div class="info-box">
-        <h2>Privacy Information</h2>
-        <p>
-          Images selected for editing are processed by the tools and services
-          used on this website. The background removal library may download
-          its AI model to your browser. The image generator sends your text
-          prompt to an external image service. Do not upload confidential
-          or sensitive images. This website may use Google AdSense
-          advertising services, which may use cookies or similar technologies
-          according to Google's policies and your applicable consent choices.
-        </p>
-      </div>
-    </div>
-  </section>
+ <p class="note">
+  AI processing takes some time when loading for the first time.
+  Keep your internet connection active and do not close this page during processing.
+  Images are processed in your browser.
+ </p>
 
 </main>
 
 <footer>
-  <div class="container">
-    <h2>BG Remover NNK</h2>
-    <p>Remove. Change. Create.</p>
-    <p>Created by Nasiruddin Khan</p>
-    <p>© <span id="year"></span> BG Remover NNK. All rights reserved.</p>
-    <p>
-      <a href="#about">About</a>
-      <a href="#privacy">Privacy</a>
-      <a href="#faq">FAQ</a>
-    </p>
-  </div>
+ © 2026 BG Remover NNK. All Rights Reserved.
 </footer>
 
-<script>
-  document.getElementById("year").textContent =
-    new Date().getFullYear();
+<script type="module">
 
-  /* ---------------------------------
-     AI BACKGROUND REMOVER
-  --------------------------------- */
+const $ = id => document.getElementById(id);
 
-  let selectedImage = null;
-  let outputURL = null;
+let originalFile = null;
+let transparentBlob = null;
+let remover = null;
+let modulePromise = null;
+let transparentURL = null;
+let colorURL = null;
+let busy = false;
+let jobNumber = 0;
 
-  const fileInput = document.getElementById("removeFile");
-  const removeButton = document.getElementById("removeBtn");
-  const removeStatus = document.getElementById("removeStatus");
-  const preview = document.getElementById("removePreview");
-  const download = document.getElementById("removeDownload");
+function revoke(url){
+ if(url) URL.revokeObjectURL(url);
+}
 
-  fileInput.addEventListener("change", function () {
-    selectedImage = this.files && this.files[0]
-      ? this.files[0]
-      : null;
+function showStatus(message){
+ $("status").textContent = message;
+ $("colorStatus").textContent = message;
+}
 
-    preview.classList.add("hidden");
-    download.classList.add("hidden");
+function progress(value){
+ $("progress").style.display = "block";
+ $("bar").style.width = value + "%";
+}
 
-    if (outputURL) {
-      URL.revokeObjectURL(outputURL);
-      outputURL = null;
+function resetProgress(){
+ $("progress").style.display = "none";
+ $("bar").style.width = "0%";
+}
+
+$("removeTab").onclick = () => {
+ $("removePanel").classList.remove("hidden");
+ $("colorPanel").classList.add("hidden");
+ $("removeTab").classList.add("active");
+ $("colorTab").classList.remove("active");
+};
+
+$("colorTab").onclick = () => {
+ $("colorPanel").classList.remove("hidden");
+ $("removePanel").classList.add("hidden");
+ $("colorTab").classList.add("active");
+ $("removeTab").classList.remove("active");
+};
+
+async function loadAI(){
+ if(remover) return remover;
+ if(modulePromise) return modulePromise;
+
+ modulePromise = (async()=>{
+  const module = await import(
+   "https://esm.sh/@imgly/background-removal@1.7.0?bundle"
+  );
+  if(typeof module.default !== "function"){
+   throw new Error("AI engine could not start.");
+  }
+  remover = module.default;
+  return remover;
+ })();
+
+ try{
+  return await modulePromise;
+ }finally{
+  modulePromise = null;
+ }
+}
+
+function loadImage(blob){
+ return new Promise((resolve,reject)=>{
+  const url = URL.createObjectURL(blob);
+  const img = new Image();
+
+  img.onload = ()=>{
+   URL.revokeObjectURL(url);
+   resolve(img);
+  };
+
+  img.onerror = ()=>{
+   URL.revokeObjectURL(url);
+   reject(new Error("Image could not be opened."));
+  };
+
+  img.src = url;
+ });
+}
+
+function updateColorPreview(){
+ if(!transparentBlob) return;
+
+ const color = $("colorPicker").value;
+
+ loadImage(transparentBlob).then(img=>{
+  const canvas = document.createElement("canvas");
+  canvas.width = img.naturalWidth;
+  canvas.height = img.naturalHeight;
+
+  const ctx = canvas.getContext("2d");
+  if(!ctx) throw new Error("Canvas is unavailable.");
+
+  ctx.fillStyle = color;
+  ctx.fillRect(0,0,canvas.width,canvas.height);
+  ctx.drawImage(img,0,0);
+
+  canvas.toBlob(blob=>{
+   if(!blob) return;
+
+   revoke(colorURL);
+   colorURL = URL.createObjectURL(blob);
+
+   $("colorPreview").src = colorURL;
+   $("colorPreview").classList.remove("hidden");
+   $("colorEmpty").classList.add("hidden");
+
+   $("colorDownload").href = colorURL;
+   $("colorDownload").style.display = "block";
+   $("colorStatus").textContent = "Background color updated. Download your PNG.";
+  },"image/png");
+ }).catch(error=>{
+  $("colorStatus").textContent = error.message;
+ });
+}
+
+$("colorPicker").addEventListener("input",()=>{
+ $("colorHex").value = $("colorPicker").value;
+ updateColorPreview();
+});
+
+$("colorHex").addEventListener("change",()=>{
+ const value = $("colorHex").value.trim();
+ if(/^#[0-9a-fA-F]{6}$/.test(value)){
+  $("colorPicker").value = value;
+  updateColorPreview();
+ }else{
+  $("colorHex").value = $("colorPicker").value;
+ }
+});
+
+$("fileInput").addEventListener("change",async event=>{
+ const file = event.target.files?.[0];
+ if(!file) return;
+
+ if(!file.type.startsWith("image/")){
+  showStatus("Please select a valid image.");
+  return;
+ }
+
+ if(file.size > 15*1024*1024){
+  showStatus("Image must be smaller than 15 MB.");
+  return;
+ }
+
+ const thisJob = ++jobNumber;
+ originalFile = file;
+ transparentBlob = null;
+ busy = true;
+
+ revoke(transparentURL);
+ revoke(colorURL);
+ transparentURL = null;
+ colorURL = null;
+
+ $("preview").classList.add("hidden");
+ $("colorPreview").classList.add("hidden");
+ $("emptyText").classList.remove("hidden");
+ $("colorEmpty").classList.remove("hidden");
+
+ $("transparentDownload").style.display = "none";
+ $("colorDownload").style.display = "none";
+
+ $("removeTab").disabled = true;
+ $("colorTab").disabled = true;
+
+ progress(5);
+ showStatus("Image selected. Starting automatic AI background removal...");
+
+ try{
+  const remove = await loadAI();
+  if(thisJob !== jobNumber) return;
+
+  showStatus("AI model loaded. Removing background...");
+
+  const result = await remove(file,{
+   model:"isnet_quint8",
+   device:"cpu",
+   output:{
+    format:"image/png",
+    type:"foreground"
+   },
+   progress:(key,current,total)=>{
+    if(thisJob !== jobNumber) return;
+
+    if(total > 0){
+     const percent = Math.round(current/total*100);
+     progress(Math.min(90,10+percent*.8));
+     showStatus("AI processing: "+percent+"%");
     }
-
-    if (!selectedImage) {
-      removeStatus.textContent = "Select an image to get started.";
-      return;
-    }
-
-    if (!selectedImage.type.startsWith("image/")) {
-      selectedImage = null;
-      removeStatus.textContent = "Please select a valid image.";
-      return;
-    }
-
-    removeStatus.textContent =
-      "Image selected. Press Remove Background.";
+   }
   });
 
-  removeButton.addEventListener("click", async function () {
-    if (!selectedImage) {
-      removeStatus.textContent = "Please select an image first.";
-      return;
-    }
+  if(thisJob !== jobNumber) return;
 
-    removeButton.disabled = true;
-    removeStatus.textContent =
-      "Loading AI model. First use may take longer. Please wait...";
+  if(!(result instanceof Blob) || result.size === 0){
+   throw new Error("AI did not return a valid PNG.");
+  }
 
-    try {
-      const library = await import(
-        "https://esm.sh/@imgly/background-removal"
-      );
+  transparentBlob = result;
+  transparentURL = URL.createObjectURL(result);
 
-      const resultBlob = await library.removeBackground(selectedImage);
+  $("preview").src = transparentURL;
+  $("preview").classList.remove("hidden");
+  $("emptyText").classList.add("hidden");
 
-      if (outputURL) URL.revokeObjectURL(outputURL);
+  $("transparentDownload").href = transparentURL;
+  $("transparentDownload").style.display = "block";
 
-      outputURL = URL.createObjectURL(resultBlob);
+  progress(100);
+  showStatus("Success! Background removed. Transparent PNG is ready.");
 
-      preview.src = outputURL;
-      preview.classList.remove("hidden");
+  // Also prepare color version automatically.
+  updateColorPreview();
 
-      download.href = outputURL;
-      download.classList.remove("hidden");
+ }catch(error){
+  console.error(error);
+  if(thisJob === jobNumber){
+   showStatus("Could not remove background: "+(error.message || "Please check internet and try again."));
+  }
+ }finally{
+  if(thisJob === jobNumber){
+   busy = false;
+   $("removeTab").disabled = false;
+   $("colorTab").disabled = false;
+   setTimeout(resetProgress,1500);
+  }
+ }
+});
 
-      removeStatus.textContent =
-        "Success! Your background has been removed.";
+window.addEventListener("beforeunload",()=>{
+ revoke(transparentURL);
+ revoke(colorURL);
+});
 
-    } catch (error) {
-      console.error(error);
-
-      removeStatus.textContent =
-        "Could not process this image. Check your internet connection and try again.";
-
-    } finally {
-      removeButton.disabled = false;
-    }
-  });
-
-  /* ---------------------------------
-     BACKGROUND CHANGER
-  --------------------------------- */
-
-  let changeImage = null;
-  let changeImageURL = null;
-  let changedImageURL = null;
-
-  document.getElementById("changeFile").addEventListener("change", function () {
-    const file = this.files && this.files[0];
-
-    if (!file) return;
-
-    if (changeImageURL) URL.revokeObjectURL(changeImageURL);
-
-    changeImageURL = URL.createObjectURL(file);
-
-    const img = new Image();
-
-    img.onload = function () {
-      changeImage = img;
-      document.getElementById("changeStatus").textContent =
-        "Image ready. Choose a color and apply.";
-    };
-
-    img.onerror = function () {
-      document.getElementById("changeStatus").textContent =
-        "Could not load this image.";
-    };
-
-    img.src = changeImageURL;
-  });
-
-  document.getElementById("changeBtn").addEventListener("click", function () {
-    const status = document.getElementById("changeStatus");
-
-    if (!changeImage) {
-      status.textContent = "Please upload an image first.";
-      return;
-    }
-
-    const canvas = document.getElementById("changeCanvas");
-    const ctx = canvas.getContext("2d");
-
-    canvas.width = changeImage.naturalWidth;
-    canvas.height = changeImage.naturalHeight;
-
-    ctx.fillStyle = document.getElementById("bgColor").value;
-    ctx.fillRect(0, 0, canvas.width, canvas.height);
-
-    ctx.drawImage(changeImage, 0, 0);
-
-    canvas.classList.remove("hidden");
-
-    canvas.toBlob(function (blob) {
-      if (!blob) {
-        status.textContent = "Could not create the image.";
-        return;
-      }
-
-      if (changedImageURL) URL.revokeObjectURL(changedImageURL);
-
-      changedImageURL = URL.createObjectURL(blob);
-
-      const link = document.getElementById("changeDownload");
-      link.href = changedImageURL;
-      link.classList.remove("hidden");
-
-      status.textContent =
-        "New background applied. Download your image.";
-    }, "image/png");
-  });
-
-  /* ---------------------------------
-     AI BACKGROUND GENERATOR
-     External service; availability may change.
-  --------------------------------- */
-
-  let generatedObjectURL = null;
-
-  document.getElementById("generateBtn").addEventListener("click", function () {
-    const prompt = document.getElementById("prompt").value.trim();
-    const status = document.getElementById("generateStatus");
-    const image = document.getElementById("generatedImage");
-    const link = document.getElementById("generatedDownload");
-    const button = this;
-
-    if (!prompt) {
-      status.textContent = "Please describe your background.";
-      return;
-    }
-
-    button.disabled = true;
-    status.textContent = "Requesting an image from the external service...";
-    image.classList.add("hidden");
-    link.classList.add("hidden");
-
-    const url =
-      "https://image.pollinations.ai/prompt/" +
-      encodeURIComponent(prompt + ", high quality background, no text");
-
-    image.onload = function () {
-      status.textContent = "Image generated. Open it to save.";
-      link.href = url;
-      link.classList.remove("hidden");
-      button.disabled = false;
-    };
-
-    image.onerror = function () {
-      status.textContent =
-        "Image service unavailable. Please try again later.";
-      image.classList.add("hidden");
-      button.disabled = false;
-    };
-
-    image.src = url;
-    image.classList.remove("hidden");
-  });
 </script>
-
 </body>
 </html>
