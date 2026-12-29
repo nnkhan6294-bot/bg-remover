@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>BG Remover NNK - Free AI Background Remover Online</title>
-<meta name="description" content="Remove image backgrounds online for free with BG Remover NNK. Fast AI background removal, transparent PNG downloads and beautiful background designs.">
+<meta name="description" content="Remove image backgrounds online for free with BG Remover NNK. Advanced AI background removal, clean edges, transparent PNG downloads and beautiful background designs.">
 <meta name="keywords" content="BG Remover NNK, Free AI Background Remover, Remove Image Background, PNG Background Remover, Background Changer">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://nnkhan6294-bot.github.io/bg-remover/">
@@ -196,7 +196,6 @@ h2{
 .button:disabled{opacity:.5;cursor:not-allowed}
 .download{display:none;background:#079b65;color:white}
 
-/* BEFORE AND AFTER SECTION */
 .before-after{
  padding:20px;
  background:linear-gradient(135deg,#fff,#eaf5ff);
@@ -232,7 +231,6 @@ h2{
  font-size:13px;
  font-weight:bold;
 }
-
 .designs{
  display:grid;
  grid-template-columns:repeat(4,1fr);
@@ -325,13 +323,12 @@ footer a{
 
 <main>
 
-<!-- MAIN BACKGROUND REMOVER TOOL -->
 <section class="card" id="tool">
 
 <h2>REMOVE YOUR IMAGE BACKGROUND</h2>
 
 <p class="intro">
-Remove the background from your photo with AI.
+Remove the background from your photo with advanced AI.
 Upload your image and download a transparent PNG.
 <br><b>Maximum file size: 50 MB</b>
 </p>
@@ -391,7 +388,6 @@ Select an image to start.
 
 </section>
 
-<!-- BEFORE AND AFTER IMAGE -->
 <section class="before-after" id="beforeafter">
 <h2>SEE THE MAGIC OF AI BACKGROUND REMOVAL!</h2>
 <p>
@@ -410,7 +406,6 @@ UPLOAD YOUR PHOTO • REMOVE BACKGROUND • DOWNLOAD
 </div>
 </section>
 
-<!-- BACKGROUND DESIGNS -->
 <section class="card" id="designs">
 <h2>CHOOSE YOUR BACKGROUND DESIGN</h2>
 <p class="intro">Select a beautiful background for your photo.</p>
@@ -437,7 +432,6 @@ Remove your background first.
 </a>
 </section>
 
-<!-- FEATURES -->
 <section class="card" id="features">
 <h2>WHY USE BG REMOVER NNK?</h2>
 
@@ -538,10 +532,13 @@ function createDesigns(){
 
   btn.onclick = ()=>{
    selected = bg.id;
+
    document.querySelectorAll(".design").forEach(x=>
     x.classList.remove("selected")
    );
+
    btn.classList.add("selected");
+
    if(cutoutBlob) renderDesign();
   };
 
@@ -556,6 +553,7 @@ function createDesigns(){
 
 createDesigns();
 
+/* LOAD AI ENGINE */
 async function loadAI(){
  const mod = await import(
   "https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm"
@@ -570,6 +568,7 @@ async function loadAI(){
  return fn;
 }
 
+/* LOAD IMAGE */
 function loadImage(blob){
  return new Promise((resolve,reject)=>{
   const url = URL.createObjectURL(blob);
@@ -589,7 +588,7 @@ function loadImage(blob){
  });
 }
 
-/* Resize image before AI processing */
+/* RESIZE IMAGE */
 async function prepareImage(file,maxDimension){
  const img = await loadImage(file);
 
@@ -622,6 +621,135 @@ async function prepareImage(file,maxDimension){
  });
 }
 
+/*
+ CLEANUP PASS:
+ Removes tiny, disconnected alpha-mask fragments.
+ Keeps larger separate foreground objects.
+ Does not aggressively erase connected hair strands.
+*/
+async function cleanAlphaMask(blob){
+
+ const img = await loadImage(blob);
+
+ const canvas = document.createElement("canvas");
+ canvas.width = img.naturalWidth;
+ canvas.height = img.naturalHeight;
+
+ const ctx = canvas.getContext("2d",{willReadFrequently:true});
+
+ if(!ctx) throw new Error("Image cleanup is not available.");
+
+ ctx.drawImage(img,0,0);
+
+ const width = canvas.width;
+ const height = canvas.height;
+ const total = width * height;
+
+ const imageData = ctx.getImageData(0,0,width,height);
+ const pixels = imageData.data;
+
+ const visited = new Uint8Array(total);
+ const queue = new Int32Array(total);
+
+ /*
+  Only pixels with visible alpha are checked.
+  A very small disconnected component is treated as noise.
+ */
+ const alphaThreshold = 24;
+
+ const minimumArea = Math.max(
+  12,
+  Math.floor(total * 0.00002)
+ );
+
+ const directions = [
+  -1,0,
+  1,0,
+  0,-1,
+  0,1,
+  -1,-1,
+  1,-1,
+  -1,1,
+  1,1
+ ];
+
+ for(let start=0; start<total; start++){
+
+  const alpha = pixels[start*4+3];
+
+  if(visited[start] || alpha <= alphaThreshold){
+   continue;
+  }
+
+  let head = 0;
+  let tail = 0;
+
+  queue[tail++] = start;
+  visited[start] = 1;
+
+  while(head < tail){
+
+   const index = queue[head++];
+   const x = index % width;
+   const y = Math.floor(index / width);
+
+   for(let d=0; d<directions.length; d+=2){
+
+    const nx = x + directions[d];
+    const ny = y + directions[d+1];
+
+    if(nx < 0 || ny < 0 || nx >= width || ny >= height){
+     continue;
+    }
+
+    const next = ny * width + nx;
+
+    if(visited[next]) continue;
+
+    if(pixels[next*4+3] <= alphaThreshold){
+     continue;
+    }
+
+    visited[next] = 1;
+    queue[tail++] = next;
+   }
+  }
+
+  /*
+   Remove only very small disconnected fragments.
+   Large separate people or objects are preserved.
+  */
+  if(tail < minimumArea){
+
+   for(let i=0; i<tail; i++){
+    pixels[queue[i]*4+3] = 0;
+   }
+  }
+ }
+
+ /*
+  Remove extremely faint isolated background haze.
+  Alpha values are otherwise preserved to protect hair edges.
+ */
+ for(let i=0; i<total; i++){
+  const a = pixels[i*4+3];
+
+  if(a > 0 && a < 5){
+   pixels[i*4+3] = 0;
+  }
+ }
+
+ ctx.putImageData(imageData,0,0);
+
+ return await new Promise((resolve,reject)=>{
+  canvas.toBlob(result=>{
+   if(result) resolve(result);
+   else reject(new Error("Could not finish image cleanup."));
+  },"image/png");
+ });
+}
+
+/* FILE UPLOAD AND BACKGROUND REMOVAL */
 $("fileInput").addEventListener("change",async e=>{
 
  const file = e.target.files?.[0];
@@ -688,30 +816,45 @@ $("fileInput").addEventListener("change",async e=>{
 
   if(current !== job) return;
 
-  $("status").textContent = "Starting AI background remover...";
+  $("status").textContent = "Loading advanced AI model...";
 
   const removeBackground = await loadAI();
 
   if(current !== job) return;
 
   $("status").textContent =
-   quality === "high"
-   ? "High Quality AI processing started. Please wait..."
-   : "Fast AI processing started. Please wait...";
+   "AI is carefully detecting the subject and hair edges. Please wait...";
 
-  $("bar").style.width = "35%";
+  $("bar").style.width = "20%";
 
+  /*
+   IMPORTANT:
+   isnet_fp16 is used instead of the old small model.
+   PNG output keeps transparency and image quality.
+  */
   const result = await removeBackground(preparedImage,{
-   model:"small",
+
+   model:"isnet_fp16",
+
+   output:{
+    format:"image/png",
+    quality:1,
+    type:"foreground"
+   },
+
    progress:(key,now,total)=>{
+
     if(current !== job) return;
 
     if(total > 0){
-     const pct = Math.round(now / total * 100);
-     $("bar").style.width =
-      Math.max(5,Math.min(90,35 + pct * 0.55)) + "%";
 
-     $("status").textContent = "Loading AI model: " + pct + "%";
+     const pct = Math.round(now / total * 100);
+
+     $("bar").style.width =
+      Math.max(20,Math.min(75,20 + pct * 0.55)) + "%";
+
+     $("status").textContent =
+      "AI processing: " + pct + "%";
     }
    }
   });
@@ -722,8 +865,20 @@ $("fileInput").addEventListener("change",async e=>{
    throw new Error("Empty image result.");
   }
 
-  cutoutBlob = result;
-  cutoutURL = URL.createObjectURL(result);
+  $("status").textContent =
+   "Cleaning small unwanted background fragments...";
+
+  $("bar").style.width = "80%";
+
+  /*
+   Apply additional mask cleanup after AI removal.
+  */
+  const cleanedResult = await cleanAlphaMask(result);
+
+  if(current !== job) return;
+
+  cutoutBlob = cleanedResult;
+  cutoutURL = URL.createObjectURL(cleanedResult);
 
   $("cutout").src = cutoutURL;
   $("cutout").hidden = false;
@@ -736,7 +891,7 @@ $("fileInput").addEventListener("change",async e=>{
   $("bar").style.width = "100%";
 
   $("status").textContent =
-   "Success! Your background has been removed.";
+   "Success! AI background removal and cleanup completed.";
 
   $("designStatus").textContent =
    "Choose a background below.";
@@ -748,6 +903,7 @@ $("fileInput").addEventListener("change",async e=>{
   console.error(err);
 
   if(current === job){
+
    $("status").textContent =
     "Error: " + (err.message || "Please try again.");
 
@@ -758,6 +914,7 @@ $("fileInput").addEventListener("change",async e=>{
  }finally{
 
   if(current === job){
+
    busy = false;
 
    setTimeout(()=>{
@@ -770,6 +927,7 @@ $("fileInput").addEventListener("change",async e=>{
  }
 });
 
+/* BACKGROUND DESIGN */
 async function renderDesign(){
 
  if(!cutoutBlob) return;
@@ -798,6 +956,7 @@ async function renderDesign(){
 
    gradient.addColorStop(0,bg.colors[0]);
    gradient.addColorStop(1,bg.colors[1]);
+
    ctx.fillStyle = gradient;
 
   }else{
@@ -828,6 +987,7 @@ async function renderDesign(){
    bg.name + " background applied successfully.";
 
  }catch(err){
+
   $("designStatus").textContent = "Error: " + err.message;
  }
 }
