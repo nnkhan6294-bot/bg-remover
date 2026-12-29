@@ -2,1003 +2,1280 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>BG Remover NNK - Free AI Background Remover Online</title>
-<meta name="description" content="Remove image backgrounds online for free with BG Remover NNK. Advanced AI background removal, clean edges, transparent PNG downloads and beautiful background designs.">
-<meta name="keywords" content="BG Remover NNK, Free AI Background Remover, Remove Image Background, PNG Background Remover, Background Changer">
-<meta name="robots" content="index,follow">
-<link rel="canonical" href="https://nnkhan6294-bot.github.io/bg-remover/">
+  <title>BG Remover NNK - Free AI Background Remover Online</title>
 
-<!-- GOOGLE SEARCH CONSOLE VERIFICATION -->
-<meta name="google-site-verification" content="Yx73SlDtBSh6LZ-YTDoXZyJVRvu-Si4B6Wh3iVrwcX4">
+  <meta name="description" content="Remove image backgrounds online for free with BG Remover NNK. Get clean AI background removal, transparent PNG downloads and beautiful background designs.">
+  <meta name="keywords" content="BG Remover NNK, Free AI Background Remover, Remove Image Background, Transparent PNG Maker, Background Changer, Photo Background Remover">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Nasir Uddin Khan">
+  <meta name="google-site-verification" content="Yx73SlDtBSh6LZ-YTDoXZyJVRvu-Si4B6Wh3iVrwcX4">
+  <meta name="google-adsense-account" content="ca-pub-8699758894187286">
+  <meta name="theme-color" content="#102a2a">
 
-<!-- GOOGLE ADSENSE -->
-<meta name="google-adsense-account" content="ca-pub-8699758894187286">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8699758894187286" crossorigin="anonymous"></script>
+  <link rel="canonical" href="https://nnkhan6294-bot.github.io/bg-remover/">
 
-<meta name="theme-color" content="#075be8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BG Remover NNK - Free AI Background Remover">
+  <meta property="og:description" content="Remove image backgrounds online for free with AI. Download clean transparent PNG images.">
+  <meta property="og:url" content="https://nnkhan6294-bot.github.io/bg-remover/">
+  <meta property="og:site_name" content="BG Remover NNK">
 
-<style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#f2f6ff;
- color:#17264a;
-}
-header{
- background:linear-gradient(120deg,#073eaf,#087df0,#19b8fa);
- color:white;
- text-align:center;
- padding:27px 12px;
-}
-header h1{margin:0;font-size:32px;font-weight:900}
-header p{font-size:14px;margin:9px 0 0}
-nav{
- display:flex;
- justify-content:center;
- flex-wrap:wrap;
- gap:18px;
- padding:13px 10px;
- background:white;
- box-shadow:0 3px 12px #12345a12;
-}
-nav a{
- color:#075be8;
- font-size:13px;
- font-weight:bold;
- text-decoration:none;
-}
-main{width:min(1000px,94%);margin:24px auto}
-.card{
- background:white;
- padding:22px;
- border-radius:19px;
- box-shadow:0 7px 25px #183c7518;
- margin-bottom:22px;
-}
-h2{
- text-align:center;
- color:#075be8;
- font-size:23px;
-}
-.intro{
- text-align:center;
- color:#65718a;
- line-height:1.7;
- font-size:14px;
-}
-.upload{
- display:block;
- background:linear-gradient(120deg,#075be8,#079cf6);
- color:white;
- text-align:center;
- padding:27px 15px;
- border-radius:16px;
- cursor:pointer;
- font-size:20px;
- font-weight:bold;
- box-shadow:0 6px 17px #075be833;
-}
-.upload small{
- display:block;
- font-size:13px;
- font-weight:normal;
- margin-top:9px;
-}
-#fileInput{display:none}
-.mode-title{
- text-align:center;
- margin:20px 0 10px;
- font-weight:bold;
- color:#304466;
-}
-.modes{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:12px;
-}
-.mode{
- border:2px solid #e0e9fa;
- padding:14px 9px;
- border-radius:12px;
- cursor:pointer;
- text-align:center;
- background:#fff;
-}
-.mode:has(input:checked){
- border-color:#075be8;
- background:#eff6ff;
-}
-.mode input{accent-color:#075be8}
-.mode strong{display:block;color:#075be8;margin:5px}
-.mode small{color:#69768c;font-size:11px}
-.status{
- text-align:center;
- color:#075be8;
- margin:15px 0;
- font-size:14px;
- line-height:1.5;
-}
-.progress{
- height:9px;
- background:#e5eaf2;
- border-radius:20px;
- display:none;
- overflow:hidden;
-}
-#bar{
- height:100%;
- width:0;
- background:linear-gradient(90deg,#075be8,#12c6e9);
- transition:width .3s;
-}
-.compare{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:10px;
- margin-top:18px;
-}
-.preview-card{
- border:1px solid #e6ebf5;
- border-radius:12px;
- padding:8px;
- text-align:center;
- min-width:0;
-}
-.preview-card h3{
- font-size:13px;
- color:#304466;
-}
-.preview{
- height:220px;
- display:flex;
- justify-content:center;
- align-items:center;
- padding:8px;
- overflow:hidden;
- background:#f5f7fb;
- border-radius:10px;
-}
-.checker{
- background-color:#fff;
- background-image:
- linear-gradient(45deg,#d8d8d8 25%,transparent 25%),
- linear-gradient(-45deg,#d8d8d8 25%,transparent 25%),
- linear-gradient(45deg,transparent 75%,#d8d8d8 75%),
- linear-gradient(-45deg,transparent 75%,#d8d8d8 75%);
- background-size:20px 20px;
- background-position:0 0,0 10px,10px -10px,-10px 0;
-}
-.preview img{
- max-width:100%;
- max-height:100%;
- object-fit:contain;
-}
-.placeholder{font-size:12px;color:#8993a6}
-.button,.download{
- display:block;
- width:100%;
- padding:14px;
- border:0;
- border-radius:11px;
- text-align:center;
- font-weight:bold;
- font-size:15px;
- margin-top:14px;
- cursor:pointer;
- text-decoration:none;
-}
-.button{background:#075be8;color:white}
-.button:disabled{opacity:.5;cursor:not-allowed}
-.download{display:none;background:#079b65;color:white}
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="BG Remover NNK">
+  <meta name="twitter:description" content="Free AI Background Remover Online">
 
-.before-after{
- padding:20px;
- background:linear-gradient(135deg,#fff,#eaf5ff);
- border:1px solid #dceaff;
- border-radius:20px;
- margin-bottom:22px;
- box-shadow:0 8px 25px #164d8d12;
- text-align:center;
-}
-.before-after h2{
- color:#075be8;
- margin:5px 0 10px;
-}
-.before-after p{
- color:#63718a;
- font-size:14px;
- line-height:1.7;
-}
-.before-after img{
- display:block;
- width:100%;
- height:auto;
- border-radius:15px;
- box-shadow:0 7px 22px #102b4b20;
-}
-.ba-note{
- display:inline-block;
- margin-top:15px;
- padding:10px 17px;
- border-radius:30px;
- background:#075be8;
- color:white;
- font-size:13px;
- font-weight:bold;
-}
-.designs{
- display:grid;
- grid-template-columns:repeat(4,1fr);
- gap:12px;
- margin-top:20px;
-}
-.design{
- width:100%;
- height:65px;
- border:3px solid white;
- border-radius:11px;
- cursor:pointer;
-}
-.design.selected{outline:3px solid #075be8}
-.design-label{
- text-align:center;
- font-size:12px;
- margin-top:5px;
- color:#58657c;
-}
-#designPreview{
- height:250px;
- display:flex;
- align-items:center;
- justify-content:center;
- overflow:hidden;
- border-radius:12px;
- padding:10px;
-}
-#designPreview img{
- max-width:100%;
- max-height:100%;
- object-fit:contain;
-}
-.features{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:13px;
-}
-.feature{
- padding:17px 10px;
- background:#f5f8ff;
- border:1px solid #e5edfb;
- border-radius:13px;
- text-align:center;
-}
-.feature .emoji{font-size:28px}
-.feature h3{font-size:14px;color:#075be8}
-.feature p{font-size:12px;color:#69768c;line-height:1.6}
-footer{
- text-align:center;
- color:#8993a6;
- font-size:12px;
- padding:25px 12px;
- line-height:2;
-}
-footer a{
- color:#075be8;
- text-decoration:none;
- margin:0 7px;
-}
-@media(max-width:600px){
- header h1{font-size:26px}
- .card{padding:15px}
- .preview{height:170px}
- .designs{grid-template-columns:repeat(3,1fr)}
- .features{grid-template-columns:1fr 1fr}
- .before-after{padding:12px}
-}
-@media(max-width:360px){
- .compare{grid-template-columns:1fr}
- .modes{grid-template-columns:1fr}
-}
-</style>
+  <!-- Google AdSense -->
+  <script async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8699758894187286"
+    crossorigin="anonymous"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "BG Remover NNK",
+    "url": "https://nnkhan6294-bot.github.io/bg-remover/",
+    "description": "Free online AI background remover for images.",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f3f6f5;
+      color: #172b2b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #102a2a, #174747);
+      color: white;
+      padding: 27px 15px 35px;
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 35px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .logo span {
+      color: #35d6a0;
+    }
+
+    header p {
+      margin-top: 8px;
+      color: #d9eeee;
+      font-size: 15px;
+    }
+
+    .container {
+      width: 94%;
+      max-width: 950px;
+      margin: 25px auto;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 22px;
+      box-shadow: 0 8px 28px rgba(16, 42, 42, 0.08);
+    }
+
+    h1, h2, h3 {
+      color: #143b3b;
+    }
+
+    h1 {
+      font-size: 27px;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 23px;
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      font-size: 17px;
+    }
+
+    .intro {
+      text-align: center;
+      color: #607373;
+      margin-bottom: 20px;
+    }
+
+    .upload-area {
+      border: 2px dashed #24b889;
+      border-radius: 16px;
+      padding: 30px 15px;
+      text-align: center;
+      background: #f4fffb;
+    }
+
+    .upload-area.dragover {
+      background: #ddfff1;
+      border-color: #087d59;
+    }
+
+    .upload-icon {
+      font-size: 45px;
+      margin-bottom: 8px;
+    }
+
+    .upload-area p {
+      color: #526969;
+      margin-bottom: 15px;
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 10px;
+      padding: 13px 20px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-block;
+      text-decoration: none;
+    }
+
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: #159b70;
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: #087d59;
+    }
+
+    .btn-dark {
+      background: #173e3e;
+      color: white;
+    }
+
+    .btn-light {
+      background: #e7f2ef;
+      color: #174747;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 18px;
+    }
+
+    .mode-box {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .mode-box label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    select {
+      padding: 11px 15px;
+      border: 1px solid #b9d4cc;
+      border-radius: 9px;
+      font-size: 15px;
+      background: white;
+      color: #173e3e;
+      width: 100%;
+      max-width: 280px;
+    }
+
+    .progress-area {
+      display: none;
+      margin-top: 20px;
+      padding: 15px;
+      border-radius: 12px;
+      background: #f4fbf8;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: #e1eeea;
+      border-radius: 20px;
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    .progress-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, #159b70, #55d6a7);
+      transition: width 0.25s;
+    }
+
+    #status {
+      text-align: center;
+      color: #176b50;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    #status.error {
+      color: #c0392b;
+    }
+
+    .preview-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .preview-box {
+      min-width: 0;
+      border: 1px solid #e0e9e6;
+      border-radius: 13px;
+      padding: 10px;
+      background: #f8fbfa;
+      text-align: center;
+    }
+
+    .preview-box h3 {
+      margin-bottom: 10px;
+    }
+
+    .preview-box img {
+      display: block;
+      width: 100%;
+      height: 250px;
+      object-fit: contain;
+      border-radius: 9px;
+      background-color: #e9efec;
+      background-image:
+        linear-gradient(45deg, #d9e1dd 25%, transparent 25%),
+        linear-gradient(-45deg, #d9e1dd 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #d9e1dd 75%),
+        linear-gradient(-45deg, transparent 75%, #d9e1dd 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+    }
+
+    .background-section {
+      margin-top: 25px;
+    }
+
+    .background-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .bg-option {
+      min-height: 65px;
+      border: 2px solid #e0e9e6;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      color: #173e3e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 12px;
+      padding: 6px;
+    }
+
+    .bg-option.selected {
+      border: 3px solid #159b70;
+      box-shadow: 0 0 0 2px #b4f0d8;
+    }
+
+    .bg-blue { background: #1769ff; color: white; }
+    .bg-sky { background: #87ceeb; }
+    .bg-black { background: #111; color: white; }
+    .bg-pink { background: #ffb6c1; }
+    .bg-green { background: #21a366; color: white; }
+    .bg-purple { background: #8a2be2; color: white; }
+    .bg-orange { background: #ff9800; }
+    .bg-red { background: #e53935; color: white; }
+    .bg-ocean { background: linear-gradient(135deg, #0077b6, #48cae4); color: white; }
+    .bg-sunset { background: linear-gradient(135deg, #ff512f, #dd2476); color: white; }
+    .bg-lavender { background: #dcd0ff; }
+    .bg-dark { background: #343a40; color: white; }
+
+    .download-area {
+      margin-top: 22px;
+      text-align: center;
+      display: none;
+    }
+
+    .download-area .btn {
+      margin: 6px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .feature {
+      padding: 17px;
+      background: #f4faf7;
+      border-radius: 12px;
+    }
+
+    .feature h3 {
+      margin-bottom: 5px;
+    }
+
+    .feature p {
+      font-size: 14px;
+      color: #607373;
+    }
+
+    .how-list {
+      padding-left: 22px;
+    }
+
+    .how-list li {
+      margin: 10px 0;
+    }
+
+    .before-after {
+      text-align: center;
+    }
+
+    .before-after img {
+      width: 100%;
+      max-width: 720px;
+      height: auto;
+      border-radius: 14px;
+      margin-top: 15px;
+    }
+
+    footer {
+      background: #102a2a;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 35px;
+    }
+
+    footer p {
+      color: #d3e4df;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin: 15px 0;
+    }
+
+    .footer-links a {
+      color: #70e1b6;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .small-note {
+      font-size: 13px;
+      color: #647575;
+      margin-top: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 16px;
+      }
+
+      h1 {
+        font-size: 23px;
+      }
+
+      .logo {
+        font-size: 30px;
+      }
+
+      .preview-box img {
+        height: 180px;
+      }
+
+      .background-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .btn {
+        padding: 12px 15px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-<h1>BG REMOVER NNK</h1>
-<p>Free AI Background Remover & Background Changer</p>
+  <div class="logo">BG <span>Remover</span> NNK</div>
+  <p>Free AI Background Remover - Clean PNG Downloads</p>
 </header>
 
-<nav>
-<a href="#tool">Remove Background</a>
-<a href="#beforeafter">Before & After</a>
-<a href="#designs">Background Designs</a>
-<a href="#features">Features</a>
-</nav>
+<main class="container">
 
-<main>
+  <section class="card">
+    <h1>Free AI Background Remover</h1>
+    <p class="intro">
+      Remove image backgrounds automatically and download transparent PNG images.
+    </p>
 
-<section class="card" id="tool">
+    <div class="upload-area" id="uploadArea">
+      <div class="upload-icon">📸</div>
+      <h2>Upload Your Image</h2>
+      <p>Select a JPG, PNG or WEBP image from your device.</p>
 
-<h2>REMOVE YOUR IMAGE BACKGROUND</h2>
+      <label for="imageInput" class="btn btn-primary">
+        Choose Image
+      </label>
 
-<p class="intro">
-Remove the background from your photo with advanced AI.
-Upload your image and download a transparent PNG.
-<br><b>Maximum file size: 50 MB</b>
-</p>
+      <input
+        type="file"
+        id="imageInput"
+        accept="image/png,image/jpeg,image/webp"
+      >
 
-<label class="upload" for="fileInput">
-📷 SELECT YOUR PHOTO
-<small>Choose JPG, JPEG, PNG or WEBP from your gallery</small>
-</label>
+      <p class="small-note">Maximum file size: 50 MB</p>
+    </div>
 
-<input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp">
+    <div class="mode-box">
+      <label for="qualityMode">Choose Processing Mode</label>
+      <select id="qualityMode">
+        <option value="fast">Fast Mode - Faster processing</option>
+        <option value="hd">HD Mode - Better edge details</option>
+      </select>
+      <p class="small-note">
+        Fast Mode uses a smaller AI model. HD Mode uses a higher-quality model.
+      </p>
+    </div>
 
-<div class="mode-title">CHOOSE PROCESSING QUALITY</div>
+    <div class="controls">
+      <button class="btn btn-primary" id="removeBtn" disabled>
+        Remove Background
+      </button>
 
-<div class="modes">
-<label class="mode">
-<input type="radio" name="quality" value="fast" checked>
-<strong>⚡ Fast Processing</strong>
-<small>Up to 1200 px - faster processing</small>
-</label>
+      <button class="btn btn-light" id="resetBtn">
+        Reset
+      </button>
+    </div>
 
-<label class="mode">
-<input type="radio" name="quality" value="high">
-<strong>✨ High Quality</strong>
-<small>Up to 2000 px - more image detail</small>
-</label>
-</div>
+    <div class="progress-area" id="progressArea">
+      <div id="status">Waiting...</div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
 
-<div class="status" id="status">
-Select an image to start.
-</div>
+    <div class="preview-grid">
+      <div class="preview-box">
+        <h3>Original Image</h3>
+        <img id="originalPreview" alt="Original uploaded image">
+      </div>
 
-<div class="progress" id="progress">
-<div id="bar"></div>
-</div>
+      <div class="preview-box">
+        <h3>Background Removed</h3>
+        <img id="resultPreview" alt="Background removed image">
+      </div>
+    </div>
 
-<div class="compare">
-<div class="preview-card">
-<h3>ORIGINAL IMAGE</h3>
-<div class="preview">
-<span class="placeholder" id="originalText">Original image</span>
-<img id="original" hidden alt="Original uploaded image">
-</div>
-</div>
+    <div class="background-section">
+      <h2>Choose a New Background</h2>
+      <p class="small-note">
+        Select a background color for your transparent image.
+      </p>
 
-<div class="preview-card">
-<h3>BACKGROUND REMOVED</h3>
-<div class="preview checker">
-<span class="placeholder" id="cutoutText">Transparent result</span>
-<img id="cutout" hidden alt="Background removed image">
-</div>
-</div>
-</div>
+      <div class="background-grid">
+        <button class="bg-option bg-blue" data-bg="#1769ff">Blue</button>
+        <button class="bg-option bg-sky" data-bg="#87ceeb">Sky Blue</button>
+        <button class="bg-option bg-black" data-bg="#111111">Black</button>
+        <button class="bg-option bg-pink" data-bg="#ffb6c1">Pink</button>
+        <button class="bg-option bg-green" data-bg="#21a366">Green</button>
+        <button class="bg-option bg-purple" data-bg="#8a2be2">Purple</button>
+        <button class="bg-option bg-orange" data-bg="#ff9800">Orange</button>
+        <button class="bg-option bg-red" data-bg="#e53935">Red</button>
+        <button class="bg-option bg-ocean" data-bg="ocean">Ocean</button>
+        <button class="bg-option bg-sunset" data-bg="sunset">Sunset</button>
+        <button class="bg-option bg-lavender" data-bg="#dcd0ff">Lavender</button>
+        <button class="bg-option bg-dark" data-bg="#343a40">Dark</button>
+      </div>
+    </div>
 
-<a id="transparentDownload" class="download" download="NNK-transparent.png">
-⬇ DOWNLOAD TRANSPARENT PNG
-</a>
+    <div class="download-area" id="downloadArea">
+      <h3>Your Image Is Ready!</h3>
+      <p class="small-note">Choose your preferred download option.</p>
 
-</section>
+      <button class="btn btn-primary" id="transparentDownload">
+        Download Transparent PNG
+      </button>
 
-<section class="before-after" id="beforeafter">
-<h2>SEE THE MAGIC OF AI BACKGROUND REMOVAL!</h2>
-<p>
-See how BG Remover NNK can transform an image.
-Remove the background and create a clean new look.
-</p>
+      <button class="btn btn-dark" id="designDownload">
+        Download With Background
+      </button>
+    </div>
+  </section>
 
-<img
-src="bg-remover-nnk-before-after.png"
-alt="BG Remover NNK before and after background removal demonstration"
-loading="lazy"
->
+  <section class="card">
+    <div class="before-after">
+      <h2>See the Magic of AI Background Removal!</h2>
+      <p class="intro">
+        See how an image can look after removing its background.
+      </p>
 
-<div class="ba-note">
-UPLOAD YOUR PHOTO • REMOVE BACKGROUND • DOWNLOAD
-</div>
-</section>
+      <img
+        src="bg-remover-nnk-before-after.png"
+        alt="Before and after AI background removal example"
+        onerror="this.style.display='none'"
+      >
+      <p class="small-note">
+        Upload your own image above to try the tool.
+      </p>
+    </div>
+  </section>
 
-<section class="card" id="designs">
-<h2>CHOOSE YOUR BACKGROUND DESIGN</h2>
-<p class="intro">Select a beautiful background for your photo.</p>
+  <section class="card">
+    <h2>Why Use BG Remover NNK?</h2>
 
-<div class="designs" id="designButtons"></div>
+    <div class="features">
+      <div class="feature">
+        <h3>⚡ Fast Processing</h3>
+        <p>Fast Mode uses a smaller AI model to reduce processing time.</p>
+      </div>
 
-<div class="preview checker" id="designPreview">
-<span class="placeholder" id="designText">
-Your designed image will appear here.
-</span>
-<img id="designed" hidden alt="Image with selected background">
-</div>
+      <div class="feature">
+        <h3>✂️ Clean Background Removal</h3>
+        <p>AI segmentation and additional cleanup help reduce unwanted isolated marks.</p>
+      </div>
 
-<button class="button" id="apply" disabled>
-APPLY BACKGROUND
-</button>
+      <div class="feature">
+        <h3>🖼️ Transparent PNG</h3>
+        <p>Download your background-free image as a PNG file.</p>
+      </div>
 
-<div class="status" id="designStatus">
-Remove your background first.
-</div>
+      <div class="feature">
+        <h3>🎨 Background Designs</h3>
+        <p>Choose from multiple colors and gradient backgrounds.</p>
+      </div>
 
-<a id="designDownload" class="download" download="NNK-designed.png">
-⬇ DOWNLOAD DESIGNED PNG
-</a>
-</section>
+      <div class="feature">
+        <h3>📱 Mobile Friendly</h3>
+        <p>Use the tool on supported phones, tablets and computers.</p>
+      </div>
 
-<section class="card" id="features">
-<h2>WHY USE BG REMOVER NNK?</h2>
+      <div class="feature">
+        <h3>🔒 Browser Processing</h3>
+        <p>Your selected image is processed locally in your browser by this tool.</p>
+      </div>
+    </div>
+  </section>
 
-<div class="features">
-<div class="feature">
-<div class="emoji">⚡</div>
-<h3>Fast Processing</h3>
-<p>Choose fast processing for smaller images.</p>
-</div>
+  <section class="card">
+    <h2>How to Remove an Image Background</h2>
+    <ol class="how-list">
+      <li>Tap the Choose Image button.</li>
+      <li>Select a JPG, PNG or WEBP image.</li>
+      <li>Choose Fast Mode or HD Mode.</li>
+      <li>Tap Remove Background.</li>
+      <li>Wait until the AI processing is complete.</li>
+      <li>Download your transparent PNG or choose a new background.</li>
+    </ol>
+  </section>
 
-<div class="feature">
-<div class="emoji">✨</div>
-<h3>High Quality</h3>
-<p>Choose a larger processing size for more detail.</p>
-</div>
+  <section class="card">
+    <h2>Frequently Asked Questions</h2>
 
-<div class="feature">
-<div class="emoji">🖼️</div>
-<h3>Transparent PNG</h3>
-<p>Download your background-free image.</p>
-</div>
+    <h3>Is BG Remover NNK free?</h3>
+    <p>Yes. You can use this website to remove image backgrounds for free.</p>
 
-<div class="feature">
-<div class="emoji">🎨</div>
-<h3>Background Designs</h3>
-<p>Choose colorful backgrounds for your photo.</p>
-</div>
+    <br>
 
-<div class="feature">
-<div class="emoji">📱</div>
-<h3>Mobile Friendly</h3>
-<p>Use the tool on phones and computers.</p>
-</div>
+    <h3>Which image formats are supported?</h3>
+    <p>JPG, JPEG, PNG and WEBP images are supported.</p>
 
-<div class="feature">
-<div class="emoji">🔒</div>
-<h3>Easy to Use</h3>
-<p>Simple upload and download experience.</p>
-</div>
-</div>
-</section>
+    <br>
+
+    <h3>Can I download a transparent image?</h3>
+    <p>Yes. Use the Download Transparent PNG button after processing.</p>
+
+    <br>
+
+    <h3>Why does processing take time?</h3>
+    <p>
+      AI processing speed depends on your device, image dimensions, available
+      memory and internet connection. The first use may take longer because
+      the AI model needs to download.
+    </p>
+
+    <br>
+
+    <h3>Are the edges always perfect?</h3>
+    <p>
+      AI background removal can make mistakes with complicated backgrounds,
+      fine hair, transparent objects or similar colors. Results may vary.
+    </p>
+  </section>
 
 </main>
 
 <footer>
-© 2026 BG Remover NNK. All Rights Reserved.
-<br>
-<a href="about.html">About Us</a>
-<a href="privacy.html">Privacy Policy</a>
-<a href="contact.html">Contact Us</a>
-<a href="terms.html">Terms</a>
-<a href="disclaimer.html">Disclaimer</a>
-<a href="how-to-use.html">How to Use</a>
+  <div class="logo">BG <span>Remover</span> NNK</div>
+
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="terms.html">Terms</a>
+    <a href="disclaimer.html">Disclaimer</a>
+    <a href="how-to-use.html">How to Use</a>
+  </div>
+
+  <p>© 2026 BG Remover NNK. All Rights Reserved.</p>
+  <p>Free Online AI Background Remover.</p>
 </footer>
 
 <script type="module">
+  const imageInput = document.getElementById("imageInput");
+  const uploadArea = document.getElementById("uploadArea");
+  const removeBtn = document.getElementById("removeBtn");
+  const resetBtn = document.getElementById("resetBtn");
+  const qualityMode = document.getElementById("qualityMode");
 
-const $ = id => document.getElementById(id);
+  const originalPreview = document.getElementById("originalPreview");
+  const resultPreview = document.getElementById("resultPreview");
 
-let cutoutBlob = null;
-let cutoutURL = null;
-let outputURL = null;
-let originalURL = null;
-let busy = false;
-let selected = "blue";
-let job = 0;
+  const progressArea = document.getElementById("progressArea");
+  const progressFill = document.getElementById("progressFill");
+  const statusText = document.getElementById("status");
 
-const backgrounds = [
-{id:"blue",name:"Blue",color:"#0879e9"},
-{id:"sky",name:"Sky Blue",colors:["#56ccf2","#2f80ed"]},
-{id:"black",name:"Black",color:"#171717"},
-{id:"pink",name:"Pink",color:"#ff9bc9"},
-{id:"green",name:"Green",color:"#18a66b"},
-{id:"purple",name:"Purple",color:"#8755d9"},
-{id:"orange",name:"Orange",color:"#ff983b"},
-{id:"red",name:"Red",color:"#e63b4d"},
-{id:"ocean",name:"Ocean",colors:["#0575e6","#00f2fe"]},
-{id:"sunset",name:"Sunset",colors:["#ff9966","#ff5e62"]},
-{id:"lavender",name:"Lavender",colors:["#c471f5","#fa71cd"]},
-{id:"dark",name:"Dark",colors:["#141e30","#394867"]}
-];
+  const downloadArea = document.getElementById("downloadArea");
+  const transparentDownload = document.getElementById("transparentDownload");
+  const designDownload = document.getElementById("designDownload");
 
-function revoke(url){
- if(url) URL.revokeObjectURL(url);
-}
+  let selectedFile = null;
+  let originalURL = null;
+  let resultURL = null;
+  let resultBlob = null;
+  let selectedBackground = "#87ceeb";
+  let aiModulePromise = null;
+  let processing = false;
 
-function createDesigns(){
- backgrounds.forEach(bg=>{
-  const wrap = document.createElement("div");
-  const btn = document.createElement("button");
+  const MAX_FILE_SIZE = 50 * 1024 * 1024;
 
-  btn.type = "button";
-  btn.className = "design";
-  btn.style.background = bg.color ||
-   `linear-gradient(135deg,${bg.colors.join(",")})`;
+  function showStatus(message, progress = null, isError = false) {
+    progressArea.style.display = "block";
+    statusText.textContent = message;
+    statusText.classList.toggle("error", isError);
 
-  if(bg.id === selected) btn.classList.add("selected");
-
-  btn.onclick = ()=>{
-   selected = bg.id;
-
-   document.querySelectorAll(".design").forEach(x=>
-    x.classList.remove("selected")
-   );
-
-   btn.classList.add("selected");
-
-   if(cutoutBlob) renderDesign();
-  };
-
-  const label = document.createElement("div");
-  label.className = "design-label";
-  label.textContent = bg.name;
-
-  wrap.append(btn,label);
-  $("designButtons").append(wrap);
- });
-}
-
-createDesigns();
-
-/* LOAD AI ENGINE */
-async function loadAI(){
- const mod = await import(
-  "https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm"
- );
-
- const fn = mod.removeBackground || mod.default;
-
- if(typeof fn !== "function"){
-  throw new Error("AI engine could not start. Please refresh the page.");
- }
-
- return fn;
-}
-
-/* LOAD IMAGE */
-function loadImage(blob){
- return new Promise((resolve,reject)=>{
-  const url = URL.createObjectURL(blob);
-  const img = new Image();
-
-  img.onload = ()=>{
-   URL.revokeObjectURL(url);
-   resolve(img);
-  };
-
-  img.onerror = ()=>{
-   URL.revokeObjectURL(url);
-   reject(new Error("Image could not be opened."));
-  };
-
-  img.src = url;
- });
-}
-
-/* RESIZE IMAGE */
-async function prepareImage(file,maxDimension){
- const img = await loadImage(file);
-
- const originalWidth = img.naturalWidth;
- const originalHeight = img.naturalHeight;
-
- const scale = Math.min(
-  1,
-  maxDimension / Math.max(originalWidth,originalHeight)
- );
-
- const width = Math.max(1,Math.round(originalWidth * scale));
- const height = Math.max(1,Math.round(originalHeight * scale));
-
- const canvas = document.createElement("canvas");
- canvas.width = width;
- canvas.height = height;
-
- const ctx = canvas.getContext("2d");
-
- if(!ctx) throw new Error("Canvas is not available.");
-
- ctx.drawImage(img,0,0,width,height);
-
- return await new Promise((resolve,reject)=>{
-  canvas.toBlob(blob=>{
-   if(blob) resolve(blob);
-   else reject(new Error("Could not prepare the image."));
-  },"image/png");
- });
-}
-
-/*
- CLEANUP PASS:
- Removes tiny, disconnected alpha-mask fragments.
- Keeps larger separate foreground objects.
- Does not aggressively erase connected hair strands.
-*/
-async function cleanAlphaMask(blob){
-
- const img = await loadImage(blob);
-
- const canvas = document.createElement("canvas");
- canvas.width = img.naturalWidth;
- canvas.height = img.naturalHeight;
-
- const ctx = canvas.getContext("2d",{willReadFrequently:true});
-
- if(!ctx) throw new Error("Image cleanup is not available.");
-
- ctx.drawImage(img,0,0);
-
- const width = canvas.width;
- const height = canvas.height;
- const total = width * height;
-
- const imageData = ctx.getImageData(0,0,width,height);
- const pixels = imageData.data;
-
- const visited = new Uint8Array(total);
- const queue = new Int32Array(total);
-
- /*
-  Only pixels with visible alpha are checked.
-  A very small disconnected component is treated as noise.
- */
- const alphaThreshold = 24;
-
- const minimumArea = Math.max(
-  12,
-  Math.floor(total * 0.00002)
- );
-
- const directions = [
-  -1,0,
-  1,0,
-  0,-1,
-  0,1,
-  -1,-1,
-  1,-1,
-  -1,1,
-  1,1
- ];
-
- for(let start=0; start<total; start++){
-
-  const alpha = pixels[start*4+3];
-
-  if(visited[start] || alpha <= alphaThreshold){
-   continue;
+    if (progress !== null) {
+      const value = Math.max(0, Math.min(100, progress));
+      progressFill.style.width = value + "%";
+    }
   }
 
-  let head = 0;
-  let tail = 0;
+  function revokeURL(url) {
+    if (url) URL.revokeObjectURL(url);
+  }
 
-  queue[tail++] = start;
-  visited[start] = 1;
+  function resetResult() {
+    revokeURL(resultURL);
+    resultURL = null;
+    resultBlob = null;
+    resultPreview.removeAttribute("src");
+    downloadArea.style.display = "none";
+  }
 
-  while(head < tail){
+  function setBusy(value) {
+    processing = value;
+    removeBtn.disabled = value || !selectedFile;
+    resetBtn.disabled = value;
+    imageInput.disabled = value;
+    qualityMode.disabled = value;
+  }
 
-   const index = queue[head++];
-   const x = index % width;
-   const y = Math.floor(index / width);
-
-   for(let d=0; d<directions.length; d+=2){
-
-    const nx = x + directions[d];
-    const ny = y + directions[d+1];
-
-    if(nx < 0 || ny < 0 || nx >= width || ny >= height){
-     continue;
+  function loadAI() {
+    if (!aiModulePromise) {
+      aiModulePromise = import(
+        "https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm"
+      ).catch(error => {
+        aiModulePromise = null;
+        throw error;
+      });
     }
 
-    const next = ny * width + nx;
+    return aiModulePromise;
+  }
 
-    if(visited[next]) continue;
+  function prepareImage(file, maxDimension) {
+    return new Promise((resolve, reject) => {
+      const image = new Image();
+      const temporaryURL = URL.createObjectURL(file);
 
-    if(pixels[next*4+3] <= alphaThreshold){
-     continue;
-    }
+      image.onload = () => {
+        try {
+          let width = image.naturalWidth;
+          let height = image.naturalHeight;
 
-    visited[next] = 1;
-    queue[tail++] = next;
-   }
+          const largest = Math.max(width, height);
+
+          if (largest > maxDimension) {
+            const scale = maxDimension / largest;
+            width = Math.round(width * scale);
+            height = Math.round(height * scale);
+          }
+
+          const canvas = document.createElement("canvas");
+          canvas.width = width;
+          canvas.height = height;
+
+          const context = canvas.getContext("2d", {
+            alpha: true
+          });
+
+          if (!context) {
+            throw new Error("Your browser cannot prepare this image.");
+          }
+
+          context.drawImage(image, 0, 0, width, height);
+
+          canvas.toBlob(blob => {
+            URL.revokeObjectURL(temporaryURL);
+
+            if (!blob) {
+              reject(new Error("Could not prepare the image."));
+              return;
+            }
+
+            resolve(blob);
+          }, "image/png");
+
+        } catch (error) {
+          URL.revokeObjectURL(temporaryURL);
+          reject(error);
+        }
+      };
+
+      image.onerror = () => {
+        URL.revokeObjectURL(temporaryURL);
+        reject(new Error("Could not read this image."));
+      };
+
+      image.src = temporaryURL;
+    });
   }
 
   /*
-   Remove only very small disconnected fragments.
-   Large separate people or objects are preserved.
+    Additional cleanup:
+    - Checks the alpha mask at a smaller resolution.
+    - Removes very small isolated foreground specks.
+    - Keeps the largest subject and meaningful connected areas.
+    - Avoids expensive full-resolution component scanning.
   */
-  if(tail < minimumArea){
+  async function cleanSmallIslands(blob) {
+    const bitmap = await createImageBitmap(blob);
 
-   for(let i=0; i<tail; i++){
-    pixels[queue[i]*4+3] = 0;
-   }
-  }
- }
+    try {
+      const maxSide = 420;
+      const scale = Math.min(1, maxSide / Math.max(bitmap.width, bitmap.height));
 
- /*
-  Remove extremely faint isolated background haze.
-  Alpha values are otherwise preserved to protect hair edges.
- */
- for(let i=0; i<total; i++){
-  const a = pixels[i*4+3];
+      const smallWidth = Math.max(1, Math.round(bitmap.width * scale));
+      const smallHeight = Math.max(1, Math.round(bitmap.height * scale));
 
-  if(a > 0 && a < 5){
-   pixels[i*4+3] = 0;
-  }
- }
+      const smallCanvas = document.createElement("canvas");
+      smallCanvas.width = smallWidth;
+      smallCanvas.height = smallHeight;
 
- ctx.putImageData(imageData,0,0);
+      const smallContext = smallCanvas.getContext("2d", {
+        willReadFrequently: true
+      });
 
- return await new Promise((resolve,reject)=>{
-  canvas.toBlob(result=>{
-   if(result) resolve(result);
-   else reject(new Error("Could not finish image cleanup."));
-  },"image/png");
- });
-}
+      smallContext.drawImage(bitmap, 0, 0, smallWidth, smallHeight);
 
-/* FILE UPLOAD AND BACKGROUND REMOVAL */
-$("fileInput").addEventListener("change",async e=>{
+      const imageData = smallContext.getImageData(
+        0, 0, smallWidth, smallHeight
+      );
 
- const file = e.target.files?.[0];
- if(!file) return;
+      const data = imageData.data;
+      const total = smallWidth * smallHeight;
 
- if(!["image/jpeg","image/png","image/webp"].includes(file.type)){
-  $("status").textContent = "Please select JPG, PNG or WEBP.";
-  e.target.value = "";
-  return;
- }
+      const visited = new Uint8Array(total);
+      const queue = new Int32Array(total);
+      const removeIsland = new Uint8Array(total);
 
- if(file.size > 50 * 1024 * 1024){
-  $("status").textContent = "Maximum file size is 50 MB.";
-  e.target.value = "";
-  return;
- }
+      const minIslandSize = Math.max(12, Math.floor(total * 0.00008));
 
- if(busy){
-  $("status").textContent = "Please wait for the current image to finish.";
-  e.target.value = "";
-  return;
- }
+      let largestSize = 0;
+      let largestStart = -1;
 
- busy = true;
- const current = ++job;
+      for (let i = 0; i < total; i++) {
+        if (visited[i]) continue;
 
- revoke(cutoutURL);
- revoke(outputURL);
- revoke(originalURL);
+        const alpha = data[i * 4 + 3];
 
- cutoutBlob = null;
- cutoutURL = null;
- outputURL = null;
+        if (alpha < 40) {
+          visited[i] = 1;
+          continue;
+        }
 
- originalURL = URL.createObjectURL(file);
+        let head = 0;
+        let tail = 0;
+        let start = i;
 
- $("original").src = originalURL;
- $("original").hidden = false;
- $("originalText").hidden = true;
+        queue[tail++] = i;
+        visited[i] = 1;
 
- $("cutout").hidden = true;
- $("cutoutText").hidden = false;
- $("transparentDownload").style.display = "none";
+        while (head < tail) {
+          const current = queue[head++];
 
- $("designed").hidden = true;
- $("designText").hidden = false;
- $("designDownload").style.display = "none";
- $("apply").disabled = true;
+          const x = current % smallWidth;
+          const y = Math.floor(current / smallWidth);
 
- $("progress").style.display = "block";
- $("bar").style.width = "5%";
+          const neighbors = [
+            x > 0 ? current - 1 : -1,
+            x < smallWidth - 1 ? current + 1 : -1,
+            y > 0 ? current - smallWidth : -1,
+            y < smallHeight - 1 ? current + smallWidth : -1
+          ];
 
- const quality = document.querySelector(
-  'input[name="quality"]:checked'
- ).value;
+          for (let n = 0; n < neighbors.length; n++) {
+            const next = neighbors[n];
 
- const maxDimension = quality === "high" ? 2000 : 1200;
+            if (next < 0 || visited[next]) continue;
 
- $("status").textContent = "Preparing your image...";
+            if (data[next * 4 + 3] >= 40) {
+              visited[next] = 1;
+              queue[tail++] = next;
+            }
+          }
+        }
 
- try{
+        if (tail > largestSize) {
+          largestSize = tail;
+          largestStart = start;
+        }
 
-  const preparedImage = await prepareImage(file,maxDimension);
+        if (tail < minIslandSize) {
+          for (let j = 0; j < tail; j++) {
+            removeIsland[queue[j]] = 1;
+          }
+        }
+      }
 
-  if(current !== job) return;
+      if (largestStart >= 0) {
+        removeIsland[largestStart] = 0;
+      }
 
-  $("status").textContent = "Loading advanced AI model...";
+      // Keep the original image dimensions for the final PNG.
+      const outputCanvas = document.createElement("canvas");
+      outputCanvas.width = bitmap.width;
+      outputCanvas.height = bitmap.height;
 
-  const removeBackground = await loadAI();
+      const outputContext = outputCanvas.getContext("2d", {
+        willReadFrequently: true
+      });
 
-  if(current !== job) return;
+      outputContext.drawImage(bitmap, 0, 0);
 
-  $("status").textContent =
-   "AI is carefully detecting the subject and hair edges. Please wait...";
+      const fullData = outputContext.getImageData(
+        0, 0, bitmap.width, bitmap.height
+      );
 
-  $("bar").style.width = "20%";
+      const pixels = fullData.data;
 
-  /*
-   IMPORTANT:
-   isnet_fp16 is used instead of the old small model.
-   PNG output keeps transparency and image quality.
-  */
-  const result = await removeBackground(preparedImage,{
+      for (let y = 0; y < bitmap.height; y++) {
+        const smallY = Math.min(
+          smallHeight - 1,
+          Math.floor(y * smallHeight / bitmap.height)
+        );
 
-   model:"isnet_fp16",
+        for (let x = 0; x < bitmap.width; x++) {
+          const smallX = Math.min(
+            smallWidth - 1,
+            Math.floor(x * smallWidth / bitmap.width)
+          );
 
-   output:{
-    format:"image/png",
-    quality:1,
-    type:"foreground"
-   },
+          const smallIndex = smallY * smallWidth + smallX;
 
-   progress:(key,now,total)=>{
+          if (removeIsland[smallIndex]) {
+            const fullIndex = (y * bitmap.width + x) * 4;
+            pixels[fullIndex + 3] = 0;
+          }
+        }
+      }
 
-    if(current !== job) return;
+      outputContext.putImageData(fullData, 0, 0);
 
-    if(total > 0){
+      return await new Promise((resolve, reject) => {
+        outputCanvas.toBlob(blobResult => {
+          if (blobResult) resolve(blobResult);
+          else reject(new Error("Could not create the cleaned PNG."));
+        }, "image/png");
+      });
 
-     const pct = Math.round(now / total * 100);
-
-     $("bar").style.width =
-      Math.max(20,Math.min(75,20 + pct * 0.55)) + "%";
-
-     $("status").textContent =
-      "AI processing: " + pct + "%";
+    } finally {
+      bitmap.close();
     }
-   }
+  }
+
+  async function handleSelectedFile(file) {
+    if (!file) return;
+
+    if (processing) return;
+
+    resetResult();
+
+    const validTypes = [
+      "image/jpeg",
+      "image/png",
+      "image/webp"
+    ];
+
+    if (!validTypes.includes(file.type)) {
+      showStatus("Please select a JPG, PNG or WEBP image.", 0, true);
+      return;
+    }
+
+    if (file.size > MAX_FILE_SIZE) {
+      showStatus("Image is too large. Maximum size is 50 MB.", 0, true);
+      return;
+    }
+
+    if (file.size === 0) {
+      showStatus("This image file is empty.", 0, true);
+      return;
+    }
+
+    selectedFile = file;
+    removeBtn.disabled = true;
+
+    showStatus("Uploading Image...", 10);
+
+    try {
+      // The image is prepared locally in the browser.
+      const newURL = URL.createObjectURL(file);
+
+      const testImage = new Image();
+
+      await new Promise((resolve, reject) => {
+        testImage.onload = resolve;
+        testImage.onerror = () => reject(
+          new Error("Could not open this image.")
+        );
+        testImage.src = newURL;
+      });
+
+      revokeURL(originalURL);
+      originalURL = newURL;
+
+      originalPreview.src = originalURL;
+
+      showStatus("Upload Complete! Image is ready.", 100);
+      removeBtn.disabled = false;
+
+    } catch (error) {
+      selectedFile = null;
+      removeBtn.disabled = true;
+      showStatus(error.message || "Image upload failed.", 0, true);
+    }
+  }
+
+  imageInput.addEventListener("change", event => {
+    const file = event.target.files[0];
+    handleSelectedFile(file);
   });
 
-  if(current !== job) return;
-
-  if(!(result instanceof Blob) || !result.size){
-   throw new Error("Empty image result.");
-  }
-
-  $("status").textContent =
-   "Cleaning small unwanted background fragments...";
-
-  $("bar").style.width = "80%";
-
-  /*
-   Apply additional mask cleanup after AI removal.
-  */
-  const cleanedResult = await cleanAlphaMask(result);
-
-  if(current !== job) return;
-
-  cutoutBlob = cleanedResult;
-  cutoutURL = URL.createObjectURL(cleanedResult);
-
-  $("cutout").src = cutoutURL;
-  $("cutout").hidden = false;
-  $("cutoutText").hidden = true;
-
-  $("transparentDownload").href = cutoutURL;
-  $("transparentDownload").style.display = "block";
-
-  $("apply").disabled = false;
-  $("bar").style.width = "100%";
-
-  $("status").textContent =
-   "Success! AI background removal and cleanup completed.";
-
-  $("designStatus").textContent =
-   "Choose a background below.";
-
-  await renderDesign();
-
- }catch(err){
-
-  console.error(err);
-
-  if(current === job){
-
-   $("status").textContent =
-    "Error: " + (err.message || "Please try again.");
-
-   $("designStatus").textContent =
-    "Check your internet connection and try again.";
-  }
-
- }finally{
-
-  if(current === job){
-
-   busy = false;
-
-   setTimeout(()=>{
-    $("progress").style.display = "none";
-    $("bar").style.width = "0%";
-   },1200);
-  }
-
-  e.target.value = "";
- }
-});
-
-/* BACKGROUND DESIGN */
-async function renderDesign(){
-
- if(!cutoutBlob) return;
-
- const bg = backgrounds.find(x=>x.id === selected);
- if(!bg) return;
-
- $("designStatus").textContent = "Creating your design...";
-
- try{
-
-  const img = await loadImage(cutoutBlob);
-
-  const canvas = document.createElement("canvas");
-  canvas.width = img.naturalWidth;
-  canvas.height = img.naturalHeight;
-
-  const ctx = canvas.getContext("2d");
-  if(!ctx) throw new Error("Canvas unavailable.");
-
-  if(bg.colors){
-
-   const gradient = ctx.createLinearGradient(
-    0,0,canvas.width,canvas.height
-   );
-
-   gradient.addColorStop(0,bg.colors[0]);
-   gradient.addColorStop(1,bg.colors[1]);
-
-   ctx.fillStyle = gradient;
-
-  }else{
-   ctx.fillStyle = bg.color;
-  }
-
-  ctx.fillRect(0,0,canvas.width,canvas.height);
-  ctx.drawImage(img,0,0);
-
-  const blob = await new Promise((resolve,reject)=>{
-   canvas.toBlob(b=>{
-    if(b) resolve(b);
-    else reject(new Error("PNG creation failed."));
-   },"image/png");
+  uploadArea.addEventListener("dragover", event => {
+    event.preventDefault();
+    uploadArea.classList.add("dragover");
   });
 
-  revoke(outputURL);
-  outputURL = URL.createObjectURL(blob);
+  uploadArea.addEventListener("dragleave", () => {
+    uploadArea.classList.remove("dragover");
+  });
 
-  $("designed").src = outputURL;
-  $("designed").hidden = false;
-  $("designText").hidden = true;
+  uploadArea.addEventListener("drop", event => {
+    event.preventDefault();
+    uploadArea.classList.remove("dragover");
 
-  $("designDownload").href = outputURL;
-  $("designDownload").style.display = "block";
+    const file = event.dataTransfer.files[0];
 
-  $("designStatus").textContent =
-   bg.name + " background applied successfully.";
+    if (file) {
+      imageInput.value = "";
+      handleSelectedFile(file);
+    }
+  });
 
- }catch(err){
+  removeBtn.addEventListener("click", async () => {
+    if (!selectedFile || processing) return;
 
-  $("designStatus").textContent = "Error: " + err.message;
- }
-}
+    setBusy(true);
+    resetResult();
 
-$("apply").addEventListener("click",renderDesign);
+    showStatus("Preparing image...", 5);
 
-window.addEventListener("beforeunload",()=>{
- revoke(cutoutURL);
- revoke(outputURL);
- revoke(originalURL);
-});
+    try {
+      const mode = qualityMode.value;
+
+      const maxDimension = mode === "fast" ? 1000 : 1800;
+      const modelName = mode === "fast"
+        ? "isnet_quint8"
+        : "isnet_fp16";
+
+      showStatus("Preparing image for AI...", 10);
+
+      const preparedFile = await prepareImage(
+        selectedFile,
+        maxDimension
+      );
+
+      showStatus("Loading AI Background Remover...", 15);
+
+      const module = await loadAI();
+
+      const removeBackground =
+        module.removeBackground || module.default;
+
+      if (typeof removeBackground !== "function") {
+        throw new Error("AI background removal could not start.");
+      }
+
+      showStatus("Processing Image...", 20);
+
+      const aiResult = await removeBackground(preparedFile, {
+        model: modelName,
+        output: {
+          format: "image/png",
+          quality: 1
+        },
+        progress: (key, current, total) => {
+          if (total > 0) {
+            const percent = Math.round(
+              20 + (current / total) * 65
+            );
+
+            showStatus(
+              "Processing Image... " + percent + "%",
+              percent
+            );
+          } else {
+            showStatus("Processing Image...", 30);
+          }
+        }
+      });
+
+      showStatus("Cleaning unwanted small marks...", 88);
+
+      // Additional cleanup is performed on the generated alpha mask.
+      const cleanedBlob = await cleanSmallIslands(aiResult);
+
+      resultBlob = cleanedBlob;
+      resultURL = URL.createObjectURL(cleanedBlob);
+
+      resultPreview.src = resultURL;
+
+      showStatus("Background Removed Successfully!", 100);
+
+      downloadArea.style.display = "block";
+
+    } catch (error) {
+      console.error(error);
+
+      showStatus(
+        "Error: " + (error.message || "Could not process image."),
+        0,
+        true
+      );
+
+    } finally {
+      setBusy(false);
+    }
+  });
+
+  function downloadBlob(blob, filename) {
+    if (!blob) return;
+
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+
+    link.href = url;
+    link.download = filename;
+
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+  }
+
+  transparentDownload.addEventListener("click", () => {
+    if (!resultBlob) return;
+
+    showStatus("Preparing Download...", 95);
+
+    downloadBlob(resultBlob, "BG-Remover-NNK-Transparent.png");
+
+    showStatus("Download Ready!", 100);
+  });
+
+  function drawBackground(context, width, height, background) {
+    if (background === "ocean") {
+      const gradient = context.createLinearGradient(
+        0, 0, width, height
+      );
+
+      gradient.addColorStop(0, "#0077b6");
+      gradient.addColorStop(1, "#48cae4");
+
+      context.fillStyle = gradient;
+
+    } else if (background === "sunset") {
+      const gradient = context.createLinearGradient(
+        0, 0, width, height
+      );
+
+      gradient.addColorStop(0, "#ff512f");
+      gradient.addColorStop(1, "#dd2476");
+
+      context.fillStyle = gradient;
+
+    } else {
+      context.fillStyle = background;
+    }
+
+    context.fillRect(0, 0, width, height);
+  }
+
+  async function downloadWithBackground() {
+    if (!resultBlob) return;
+
+    try {
+      showStatus("Preparing Download...", 95);
+
+      const bitmap = await createImageBitmap(resultBlob);
+
+      const canvas = document.createElement("canvas");
+      canvas.width = bitmap.width;
+      canvas.height = bitmap.height;
+
+      const context = canvas.getContext("2d");
+
+      drawBackground(
+        context,
+        canvas.width,
+        canvas.height,
+        selectedBackground
+      );
+
+      context.drawImage(bitmap, 0, 0);
+      bitmap.close();
+
+      canvas.toBlob(blob => {
+        if (!blob) {
+          showStatus("Could not create download.", 0, true);
+          return;
+        }
+
+        downloadBlob(blob, "BG-Remover-NNK-Background.png");
+        showStatus("Download Ready!", 100);
+
+      }, "image/png");
+
+    } catch (error) {
+      showStatus("Download failed: " + error.message, 0, true);
+    }
+  }
+
+  designDownload.addEventListener("click", downloadWithBackground);
+
+  document.querySelectorAll(".bg-option").forEach(button => {
+    button.addEventListener("click", () => {
+      selectedBackground = button.dataset.bg;
+
+      document.querySelectorAll(".bg-option").forEach(item => {
+        item.classList.remove("selected");
+      });
+
+      button.classList.add("selected");
+    });
+  });
+
+  resetBtn.addEventListener("click", () => {
+    if (processing) return;
+
+    selectedFile = null;
+
+    revokeURL(originalURL);
+    originalURL = null;
+
+    resetResult();
+
+    imageInput.value = "";
+    originalPreview.removeAttribute("src");
+
+    progressArea.style.display = "none";
+    progressFill.style.width = "0%";
+
+    statusText.textContent = "Waiting...";
+    statusText.classList.remove("error");
+
+    removeBtn.disabled = true;
+    qualityMode.disabled = false;
+
+    selectedBackground = "#87ceeb";
+
+    document.querySelectorAll(".bg-option").forEach(item => {
+      item.classList.remove("selected");
+    });
+  });
 
 </script>
 
